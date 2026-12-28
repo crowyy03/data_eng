@@ -1,0 +1,28 @@
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: full-tuned
+  namespace: hh
+spec:
+  backoffLimit: 0
+  template:
+    spec:
+      restartPolicy: Never
+      containers:
+        - name: skill-pairs
+          image: skill-pairs:1.0
+          imagePullPolicy: Never
+          args: ["full", "--out", "results/devops/k8s/full-tuned"]
+          env:
+            - name: S3_ENDPOINT
+              value: http://host.docker.internal:9000
+          envFrom:
+            - secretRef:
+                name: s3-creds
+          resources:
+            requests:
+              cpu: "500m"
+              memory: "336Mi"
+            limits:
+              cpu: "1"
+              memory: "336Mi"

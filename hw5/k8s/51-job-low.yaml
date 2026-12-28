@@ -1,0 +1,24 @@
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: low-burn
+  namespace: hh
+spec:
+  backoffLimit: 0
+  podFailurePolicy:
+    rules:
+      - action: Ignore
+        onPodConditions:
+          - type: DisruptionTarget
+  template:
+    spec:
+      priorityClassName: hh-low
+      restartPolicy: Never
+      containers:
+        - name: burn
+          image: skill-pairs:1.0
+          imagePullPolicy: Never
+          args: ["burn", "--seconds", "40"]
+          resources:
+            requests: {cpu: "10", memory: "64Mi"}
+            limits: {cpu: "10", memory: "64Mi"}

@@ -1,0 +1,25 @@
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: high-skills
+  namespace: hh
+spec:
+  backoffLimit: 0
+  template:
+    spec:
+      priorityClassName: hh-high
+      restartPolicy: Never
+      containers:
+        - name: skill-pairs
+          image: skill-pairs:1.0
+          imagePullPolicy: Never
+          args: ["full", "--out", "results/devops/k8s/high"]
+          env:
+            - name: S3_ENDPOINT
+              value: http://rustfs.hh.svc.cluster.local:9000
+          envFrom:
+            - secretRef:
+                name: s3-creds
+          resources:
+            requests: {cpu: "4", memory: "336Mi"}
+            limits: {cpu: "4", memory: "336Mi"}

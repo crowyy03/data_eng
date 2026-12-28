@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>ДЗ 5: расчёт пар навыков в Kubernetes</title>
+<style>
+  @page { size: A4; margin: 16mm 14mm; }
+  body { font-family: -apple-system, "Helvetica Neue", Arial, sans-serif; font-size: 10.5pt; line-height: 1.45; color: #111; }
+  h1 { font-size: 18pt; margin: 0 0 4px; }
+  h2 { font-size: 13.5pt; margin: 22px 0 8px; border-bottom: 1px solid #ccc; padding-bottom: 3px; page-break-after: avoid; }
+  h3 { font-size: 11.5pt; margin: 14px 0 6px; page-break-after: avoid; }
+  .meta { color: #555; margin-bottom: 14px; }
+  table { border-collapse: collapse; margin: 8px 0 12px; font-size: 9pt; page-break-inside: avoid; }
+  th, td { border: 1px solid #bbb; padding: 3px 6px; text-align: left; vertical-align: top; }
+  th { background: #f0f0f0; }
+  figure { margin: 8px 0 14px; page-break-inside: avoid; }
+  figure img { width: 100%; border: 1px solid #ddd; }
+  figcaption { font-size: 9pt; color: #444; margin-top: 3px; }
+  code { font-family: Menlo, monospace; font-size: 9pt; background: #f4f4f4; padding: 0 3px; }
+  .note { background: #fff8e1; border-left: 3px solid #e0b000; padding: 6px 10px; margin: 10px 0; }
+</style>
+</head>
+<body>
+
+<h1>ДЗ 5. Расчёт пар навыков в Kubernetes: ресурсы, планирование, приоритеты и квоты</h1>
+<div class="meta">Воронин Илья Андреевич, группа ИИИ-3-ИнжДан-1-5, вариант 11: DevOps-инженер. Запуски 27.11.2026 на MacBook (12 CPU, 8 ГБ под Docker Desktop 29.4.1). Kubernetes 1.37 в kind 0.33: один управляющий узел и один рабочий узел <code>hh-worker</code> на 12 CPU. Все снимки сделаны с окна Terminal во время этих запусков, журналы лежат в <code>logs/</code>.</div>
+
+<h2>1. Кластер и образ</h2>
+<p>Кластер поднят kind по <code>k8s/kind.yaml</code>. Задачи запускаются на <code>hh-worker</code>: на управляющем узле стоит taint, поэтому в событиях планировщика везде "1 node(s) had untolerated taint(s)".</p>
+{{img:01_cluster|Кластер kind: два узла, на рабочем 12 CPU}}
+<p>Образ <code>skill-pairs:1.0</code> (<code>Dockerfile</code>) содержит тот же расчёт, что в ДЗ 3: условие варианта DevOps, очистку навыков, сочетания из 1, 2 и 3 навыков. Режимы программы: <code>full</code> считает весь файл в одном поде, <code>part</code> считает свою часть файла по номеру <code>JOB_COMPLETION_INDEX</code>, <code>merge</code> складывает части, <code>verify</code> сверяет с ДЗ 3, <code>seed</code> переносит данные между хранилищами, <code>burn</code> просто занимает процессор. В конце каждого запуска программа печатает пик памяти своего контейнера из <code>/sys/fs/cgroup/memory.peak</code>, его считает ядро, а не программа. Образ загружен в узлы через <code>kind load</code>, в манифестах стоит <code>imagePullPolicy: Never</code>.</p>
+{{img:02_image|Сборка образа и загрузка в узел кластера}}
+
+<h2>2. Остановка по памяти и подбор предела</h2>
+<p>Режим <code>full</code> читает весь объект <code>s3://hh-lake/raw/hh_vacancies.jsonl</code> (55 МБ) из RustFS на хосте (<code>host.docker.internal:9000</code>) и разбирает все 10 000 вакансий в памяти. С пределом памяти 128Mi контейнер убит ядром сразу после чтения файла: <code>OOMKilled</code>, код выхода 137.</p>
+{{img:03_oom|Предел 128Mi: OOMKilled, exit code 137}}
+<p>Чтобы узнать, сколько памяти задаче нужно на самом деле, она запущена три раза с пределом 2Gi. Пик по <code>memory.peak</code>: 273.1, 273.0 и 273.1 MiB.</p>
+{{img:04_measure|Замер пика с пределом 2Gi, три прогона}}
+<p><b>Предел выбран по пику:</b> 273 MiB × 1.2 ≈ 328 MiB, округлено вверх до 336Mi. Запас 20% нужен, потому что пик зависит от данных: файл станет больше, и разбор займёт больше памяти. Запрос памяти (<code>requests.memory</code>) равен пределу, чтобы планировщик ставил под только туда, где эти 336Mi точно есть. Проверка, что предел связан с пиком: с пределом 256Mi, то есть ниже пика, все три прогона упали с <code>OOMKilled</code>, а с 336Mi все три прошли, пик 273 MiB.</p>
+{{img:05_limit|256Mi ниже пика: OOMKilled трижды; 336Mi: проходит трижды, топ-10 как в ДЗ 3}}
+
+<h2>3. Хранилище S3 внутри кластера</h2>
+<p>RustFS перенесён в кластер (<code>k8s/20-rustfs.yaml</code>): StatefulSet с одним подом и четырьмя томами PVC по 1 Гб, как четыре диска в ДЗ 2, и Service <code>rustfs</code>. Внутри кластера хранилище доступно по адресу <code>http://rustfs.hh.svc.cluster.local:9000</code>, ключи берутся из Secret <code>s3-creds</code>.</p>
+{{img:06_rustfs|RustFS в кластере: под Running, четыре тома Bound}}
+<p>Job <code>seed-rustfs</code> скопировал исходный объект и результаты ДЗ 3 (для сверки) из RustFS на хосте в RustFS в кластере. Все дальнейшие задачи работают только с хранилищем внутри кластера.</p>
+{{img:07_seed|Перенос данных во внутреннее хранилище}}
+
+<h2>4. Параллельные задачи по частям файла</h2>
+<p><code>k8s/30-job-parts.yaml</code> это Indexed Job: <code>completions: 4</code>, <code>parallelism: 4</code>. Kubernetes запускает четыре пода и передаёт каждому номер 0-3 в переменной <code>JOB_COMPLETION_INDEX</code>. Файл режется на 14 частей по 4 МиБ, как сплиты в ДЗ 3. Под с номером i берёт подряд идущие части, читает их из S3 запросами с <code>Range</code> и пишет свои счётчики в <code>results/devops/k8s/parallel/parts/part-0i.json</code>. Пик памяти части 49-61 MiB, поэтому предел для частей 80Mi (61 × 1.3).</p>
+{{img:08_parts|Четыре пода, у каждого свой диапазон байтов файла}}
+<p>Job <code>skill-merge</code> складывает четыре частичных результата и пишет <code>stack_1..3.csv</code>, Job <code>skill-verify</code> сравнивает их с результатом ДЗ 3.</p>
+{{img:09_merge_verify|Сложение частей и сверка: топ-10 пар и все сочетания совпадают с ДЗ 3}}
+<table>
+<tr><th>#</th><th>Пара</th><th>Kubernetes</th><th>ДЗ 3</th></tr>
+<tr><td>1</td><td>Docker + Linux</td><td>69</td><td>69</td></tr>
+<tr><td>2</td><td>Ansible + Linux</td><td>64</td><td>64</td></tr>
+<tr><td>3</td><td>Docker + Kubernetes</td><td>59</td><td>59</td></tr>
+<tr><td>4</td><td>Kubernetes + Linux</td><td>59</td><td>59</td></tr>
+<tr><td>5</td><td>Bash + Linux</td><td>50</td><td>50</td></tr>
+<tr><td>6</td><td>Ansible + Kubernetes</td><td>48</td><td>48</td></tr>
+<tr><td>7</td><td>Linux + Python</td><td>47</td><td>47</td></tr>
+<tr><td>8</td><td>DevOps + Linux</td><td>46</td><td>46</td></tr>
+<tr><td>9</td><td>Grafana + Linux</td><td>43</td><td>43</td></tr>
+<tr><td>10</td><td>Ansible + Docker</td><td>42</td><td>42</td></tr>
+</table>
+<p>Кроме топ-10 совпали все 286 навыков, 2 994 пары и 15 344 тройки с теми же суммами 1 739, 8 496 и 32 294.</p>
+
+<h2>5. Ожидание при нехватке процессора</h2>
+<p>Job <code>cpu-hog</code> запрашивает 11.5 CPU из 12 на рабочем узле и 45 с занимает процессор. Пока он работает, все четыре пода <code>skill-parts</code> (по 500m CPU) стоят в <code>Pending</code>, событие планировщика <code>FailedScheduling: Insufficient cpu</code>. Вытеснять некого, все поды одного приоритета. Как только <code>cpu-hog</code> завершился (12:44:44), планировщик через секунду поставил все четыре части (12:44:45), и они отработали.</p>
+{{img:10_cpu_wait|Части ждут процессор, пока его держит cpu-hog, и запускаются сразу после него}}
+<p>Важно, что планировщик смотрит на запросы (<code>requests</code>), а не на реальную загрузку: части ждали бы и в том случае, если бы <code>cpu-hog</code> ничего не считал.</p>
+
+<h2>6. Вытеснение задачи с низким приоритетом</h2>
+<p>Созданы два класса приоритета: <code>hh-low</code> (100) и <code>hh-high</code> (100 000). Job <code>low-burn</code> с приоритетом <code>hh-low</code> занимает 10 CPU. Затем запущен расчёт <code>high-skills</code> с приоритетом <code>hh-high</code> и запросом 4 CPU: оставшихся на узле 1.65 CPU (12 минус 10 у low-burn и 0.35 у RustFS и системных подов) ему не хватает. По событиям видно, что планировщик нашёл место за счёт вытеснения: <code>low-burn</code> получил <code>Preempted by pod ...</code> и <code>Killing</code>, а <code>high-skills</code> встал на узел и посчитал результат.</p>
+{{img:11_preemption|high-skills вытеснил low-burn; low-burn перезапущен после него}}
+<p>В <code>low-burn</code> задана <code>podFailurePolicy</code> с действием <code>Ignore</code> для условия <code>DisruptionTarget</code>, поэтому вытеснение не считается ошибкой задачи: Job создал новый под, тот подождал, пока <code>high-skills</code> освободит процессор, и доработал (под <code>low-burn-g2gwj</code> запущен в 12:47:53, через 10 с после старта <code>high-skills</code>). Без этой политики при <code>backoffLimit: 0</code> задача после вытеснения завершилась бы с ошибкой <code>BackoffLimitExceeded</code>: так и было в одном из пробных запусков.</p>
+
+<h2>7. Квота пространства имён</h2>
+<p>В пространстве <code>hh-quota</code> задана ResourceQuota: <code>requests.cpu=1</code>, <code>limits.cpu=2</code>, по 256Mi запросов и пределов памяти, не больше 4 подов. В нём запущены те же четыре части по 500m CPU. Квота пропускает только два пода одновременно. Для третьего API-сервер отказал Job-контроллеру ещё на создании пода: <code>forbidden: exceeded quota: hh-quota, requested: requests.cpu=500m, used: requests.cpu=1, limited: requests.cpu=1</code>. Такие поды даже не появляются в <code>Pending</code>. Когда первые два завершились, контроллер повторил попытку и запустил оставшиеся два (12:46:28 и 12:46:31).</p>
+<p>Задача, которой нужно 4 CPU, в это пространство не попадёт никогда: её запрос больше всей квоты, и Job <code>over-quota</code> висит без единого пода с той же ошибкой.</p>
+{{img:12_quota|Квота пропускает по два пода; задача больше квоты не создаётся}}
+
+<h2>8. Соответствие YARN, Mesos и Kubernetes</h2>
+<div class="note">Формулировок вопросов из учебного чата у меня не было, поэтому ниже ответы на вопросы о соответствии по темам задания: роли компонентов, единица выделения ресурсов, запросы и пределы, ожидание, приоритеты и квоты.</div>
+<table>
+<tr><th>Что</th><th>YARN</th><th>Mesos</th><th>Kubernetes</th></tr>
+<tr><td>Кто распределяет ресурсы кластера</td><td>ResourceManager, его Scheduler</td><td>Mesos master, раздаёт предложения ресурсов (offers)</td><td>kube-scheduler, состояние хранится в etcd через API-сервер</td></tr>
+<tr><td>Агент на узле</td><td>NodeManager</td><td>Mesos agent</td><td>kubelet</td></tr>
+<tr><td>Единица выделения</td><td>контейнер (память и vcores)</td><td>задача (task) с ресурсами из принятого предложения</td><td>под, запрос (<code>requests</code>) и предел (<code>limits</code>) у каждого контейнера</td></tr>
+<tr><td>Кто управляет одним приложением</td><td>ApplicationMaster, свой у каждого приложения</td><td>планировщик фреймворка (Spark, Marathon), сам принимает или отклоняет предложения</td><td>контроллер ресурса: Job-контроллер для Job, оператор для своих типов</td></tr>
+<tr><td>Модель планирования</td><td>централизованная: AM просит, RM выделяет</td><td>двухуровневая: master предлагает, фреймворк выбирает</td><td>централизованная: под описывает потребности, планировщик сам выбирает узел</td></tr>
+<tr><td>Ожидание ресурсов</td><td>запрос контейнера ждёт в очереди</td><td>фреймворк ждёт подходящего предложения</td><td>под в <code>Pending</code> с <code>FailedScheduling</code> (раздел 5)</td></tr>
+<tr><td>Изоляция и разделение кластера</td><td>очереди Capacity и Fair Scheduler</td><td>роли и веса (DRF)</td><td>пространства имён, <code>ResourceQuota</code>, <code>LimitRange</code> (раздел 7)</td></tr>
+<tr><td>Приоритет и вытеснение</td><td>приоритеты приложений, вытеснение между очередями в Capacity и Fair Scheduler</td><td>вытеснения в планировщике нет, фреймворк сам убивает свои задачи; есть revocable-ресурсы</td><td><code>PriorityClass</code> и вытеснение подов (раздел 6)</td></tr>
+<tr><td>Остановка по памяти</td><td>NodeManager убивает контейнер, превысивший память</td><td>изолятор cgroups агента</td><td>ядро убивает контейнер по cgroup-пределу, kubelet ставит <code>OOMKilled</code> (раздел 2)</td></tr>
+</table>
+<h3>Чем запросы и пределы Kubernetes отличаются от ресурсов контейнера YARN</h3>
+<p>В YARN контейнеру выделяется одно число памяти и vcores: под него резервируют место, и его же NodeManager использует как границу. В Kubernetes это два разных числа. По запросу планировщик решает, куда ставить под и хватит ли места (раздел 5: части ждали из-за запросов <code>cpu-hog</code>, а не из-за реальной загрузки). Предел ядро применяет во время работы: превысил память, и контейнер убит (раздел 2), а превышение процессора режет его по времени, но не убивает. Если запрос меньше предела, сумма пределов на узле может превышать его ресурсы: узел переподписан.</p>
+<h3>Чему соответствует ApplicationMaster</h3>
+<p>Ближе всего Job-контроллер. Он, как AM, следит за своей задачей: сколько подов нужно, какие завершились, перезапускает упавшие, выдаёт номера частям Indexed Job. Разница в том, что AM это процесс самого приложения в отдельном контейнере, а Job-контроллер один на весь кластер и живёт в kube-controller-manager. Логика "как разбить работу" у меня в программе (режимы <code>part</code> и <code>merge</code>), а Kubernetes даёт только номер части. Полноценный аналог AM это оператор: например, Spark on Kubernetes запускает драйвер, который сам создаёт поды-исполнители.</p>
+<h3>Двухуровневое планирование Mesos и планировщик Kubernetes</h3>
+<p>В Mesos master предлагает свободные ресурсы фреймворку, а фреймворк решает, что на них запустить. В Kubernetes никаких предложений нет: под заранее описывает, что ему нужно, и kube-scheduler сам подбирает узел. Это централизованная модель, ближе к YARN. Двухуровневость в Kubernetes появляется через операторы и отдельные планировщики (поле <code>schedulerName</code>), но выделяет ресурсы всё равно один кластерный механизм.</p>
+<h3>Чему соответствуют очереди YARN</h3>
+<p>Пространство имён с ResourceQuota это ближайший аналог очереди Capacity Scheduler с жёсткой ёмкостью. Разница в поведении. Квота Kubernetes отказывает в создании пода сразу, и задача ждёт, пока контроллер не повторит попытку (раздел 7). Очередь YARN принимает заявку и держит её в очереди, а ещё умеет временно отдавать простаивающую ёмкость соседней очереди. Квота же это жёсткий потолок, свободную ёмкость соседнего пространства она не берёт.</p>
+<h3>Вытеснение</h3>
+<p>В Kubernetes вытеснение делает сам планировщик: если под с высоким приоритетом не помещается, он ищет поды ниже приоритетом, удаление которых освободит место (раздел 6). В YARN вытеснение работает между очередями: если очередь получает меньше гарантированной ёмкости, у других очередей забирают контейнеры. Mesos сам задачи не вытесняет, это делают фреймворки, или ресурсы с самого начала выдаются как revocable.</p>
+
+<h2>9. Итоги</h2>
+<ul>
+  <li>Кластер kind поднят, образ с расчётом из ДЗ 3 собран и запущен как Job с запросами и пределами.</li>
+  <li>С пределом 128Mi задача получила <code>OOMKilled</code> (код 137). Пик по <code>memory.peak</code> 273 MiB в трёх прогонах, предел подобран как 336Mi (пик × 1.2). При 256Mi задача падает, при 336Mi проходит.</li>
+  <li>RustFS перенесён в кластер (StatefulSet, четыре PVC, Service), расчёт запущен Indexed Job из четырёх параллельных задач по частям файла. Топ-10 пар и все сочетания совпали с ДЗ 3.</li>
+  <li>При нехватке процессора поды ждали в <code>Pending</code> с <code>Insufficient cpu</code> и запустились сразу после освобождения. Задача <code>hh-high</code> вытеснила задачу <code>hh-low</code>, та перезапустилась после неё. Квота пространства имён пропускала по два пода и не дала создать под больше квоты.</li>
+</ul>
+</body>
+</html>

@@ -1,0 +1,107 @@
+### pod/high-skills-ctnbd
+прочитан s3://hh-lake/raw/hh_vacancies.jsonl целиком: 54994037 байт
+разобрано вакансий: 10000
+строк 10000, DevOps 289, время 0.46 с
+stack_1: 286 различных / 1739 всего, stack_2: 2994 различных / 8496 всего, stack_3: 15344 различных / 32294 всего
+топ-10 пар:
+  Docker + Linux           69
+  Ansible + Linux          64
+  Docker + Kubernetes      59
+  Kubernetes + Linux       59
+  Bash + Linux             50
+  Ansible + Kubernetes     48
+  Linux + Python           47
+  DevOps + Linux           46
+  Grafana + Linux          43
+  Ansible + Docker         42
+результат: s3://hh-lake/results/devops/k8s/high/stack_{1,2,3}.csv
+full: пик памяти контейнера (memory.peak) 273.2 MiB, предел 336 MiB
+### pod/low-burn-g2gwj
+под low-burn-g2gwj: занимаю процессор 40 с
+готово
+13m         Warning   FailedScheduling        pod/skill-parts-3-fm944                0/2 nodes are available: 1 Insufficient cpu, 1 node(s) had untolerated taint(s). preemption: 0/2 nodes are available: 1 No preemption victims found for incoming pod, 1 Preemption is not helpful for scheduling.
+13m         Warning   FailedScheduling        pod/skill-parts-3-qm4jz                0/2 nodes are available: 1 Insufficient cpu, 1 node(s) had untolerated taint(s). preemption: 0/2 nodes are available: 1 No preemption victims found for incoming pod, 1 Preemption is not helpful for scheduling.
+12m         Warning   FailedScheduling        pod/cpu-hog-jb8d2                      0/2 nodes are available: 1 Insufficient cpu, 1 node(s) had untolerated taint(s). preemption: 0/2 nodes are available: 1 No preemption victims found for incoming pod, 1 Preemption is not helpful for scheduling.
+12m         Warning   FailedScheduling        pod/skill-parts-3-8sldf                0/2 nodes are available: 1 Insufficient cpu, 1 node(s) had untolerated taint(s). preemption: 0/2 nodes are available: 1 No preemption victims found for incoming pod, 1 Preemption is not helpful for scheduling.
+12m         Warning   FailedScheduling        pod/skill-parts-1-d8w5n                0/2 nodes are available: 1 Insufficient cpu, 1 node(s) had untolerated taint(s). preemption: 0/2 nodes are available: 1 No preemption victims found for incoming pod, 1 Preemption is not helpful for scheduling.
+12m         Warning   FailedScheduling        pod/skill-parts-2-28rg5                0/2 nodes are available: 1 Insufficient cpu, 1 node(s) had untolerated taint(s). preemption: 0/2 nodes are available: 1 No preemption victims found for incoming pod, 1 Preemption is not helpful for scheduling.
+12m         Warning   FailedScheduling        pod/skill-parts-0-gll9p                0/2 nodes are available: 1 Insufficient cpu, 1 node(s) had untolerated taint(s). preemption: 0/2 nodes are available: 1 No preemption victims found for incoming pod, 1 Preemption is not helpful for scheduling.
+11m         Normal    Scheduled               pod/low-burn-sd85n                     Successfully assigned hh/low-burn-sd85n to hh-worker
+11m         Normal    SuccessfulCreate        job/low-burn                           Created pod: low-burn-sd85n
+11m         Normal    Preempted               pod/low-burn-sd85n                     Preempted by pod c6b42dc9-3978-41e3-a1e2-b33bdd39f568 on node hh-worker
+11m         Normal    Created                 pod/low-burn-sd85n                     Container created
+11m         Normal    Started                 pod/low-burn-sd85n                     Container started
+11m         Warning   FailedScheduling        pod/high-skills-swwd9                  0/2 nodes are available: 1 Insufficient cpu, 1 node(s) had untolerated taint(s). preemption: found a potential placement for pod on node hh-worker, preempting 1 victims
+11m         Normal    Killing                 pod/low-burn-sd85n                     Stopping container burn
+11m         Normal    SuccessfulCreate        job/high-skills                        Created pod: high-skills-swwd9
+11m         Normal    Pulled                  pod/low-burn-sd85n                     Container image "skill-pairs:1.0" already present on machine and can be accessed by the pod
+11m         Normal    Scheduled               pod/high-skills-swwd9                  Successfully assigned hh/high-skills-swwd9 to hh-worker
+11m         Normal    Started                 pod/high-skills-swwd9                  Container started
+11m         Normal    Created                 pod/high-skills-swwd9                  Container created
+11m         Normal    Pulled                  pod/high-skills-swwd9                  Container image "skill-pairs:1.0" already present on machine and can be accessed by the pod
+11m         Warning   BackoffLimitExceeded    job/low-burn                           Job has reached the specified backoff limit
+10m         Normal    Completed               job/high-skills                        Job completed
+10m         Normal    SuccessfulCreate        job/low-burn                           Created pod: low-burn-z889t
+10m         Normal    Scheduled               pod/low-burn-z889t                     Successfully assigned hh/low-burn-z889t to hh-worker
+10m         Normal    SuccessfulCreate        job/high-skills                        Created pod: high-skills-v6zrt
+10m         Normal    Preempted               pod/low-burn-z889t                     Preempted by pod fca07160-72b3-4c51-8075-915e0f71e754 on node hh-worker
+10m         Normal    Pulled                  pod/low-burn-z889t                     Container image "skill-pairs:1.0" already present on machine and can be accessed by the pod
+10m         Normal    Created                 pod/low-burn-z889t                     Container created
+10m         Warning   FailedScheduling        pod/high-skills-v6zrt                  0/2 nodes are available: 1 Insufficient cpu, 1 node(s) had untolerated taint(s). preemption: found a potential placement for pod on node hh-worker, preempting 1 victims
+10m         Normal    Killing                 pod/low-burn-z889t                     Stopping container burn
+10m         Normal    Started                 pod/low-burn-z889t                     Container started
+10m         Normal    Scheduled               pod/high-skills-v6zrt                  Successfully assigned hh/high-skills-v6zrt to hh-worker
+10m         Normal    Pulled                  pod/high-skills-v6zrt                  Container image "skill-pairs:1.0" already present on machine and can be accessed by the pod
+10m         Normal    Created                 pod/high-skills-v6zrt                  Container created
+10m         Normal    Started                 pod/high-skills-v6zrt                  Container started
+10m         Normal    Completed               job/high-skills                        Job completed
+10m         Normal    SuccessfulCreate        job/low-burn                           Created pod: low-burn-j5zw6
+10m         Normal    Scheduled               pod/low-burn-j5zw6                     Successfully assigned hh/low-burn-j5zw6 to hh-worker
+10m         Normal    Pulled                  pod/low-burn-j5zw6                     Container image "skill-pairs:1.0" already present on machine and can be accessed by the pod
+10m         Normal    Created                 pod/low-burn-j5zw6                     Container created
+10m         Normal    Started                 pod/low-burn-j5zw6                     Container started
+9m23s       Normal    Completed               job/low-burn                           Job completed
+4m37s       Warning   FailedScheduling        pod/skill-parts-1-vwdqk                0/2 nodes are available: 1 Insufficient cpu, 1 node(s) had untolerated taint(s). preemption: 0/2 nodes are available: 1 No preemption victims found for incoming pod, 1 Preemption is not helpful for scheduling.
+4m37s       Warning   FailedScheduling        pod/skill-parts-2-2fdw4                0/2 nodes are available: 1 Insufficient cpu, 1 node(s) had untolerated taint(s). preemption: 0/2 nodes are available: 1 No preemption victims found for incoming pod, 1 Preemption is not helpful for scheduling.
+4m37s       Warning   FailedScheduling        pod/skill-parts-3-scjmp                0/2 nodes are available: 1 Insufficient cpu, 1 node(s) had untolerated taint(s). preemption: 0/2 nodes are available: 1 No preemption victims found for incoming pod, 1 Preemption is not helpful for scheduling.
+4m37s       Warning   FailedScheduling        pod/skill-parts-0-xv7xv                0/2 nodes are available: 1 Insufficient cpu, 1 node(s) had untolerated taint(s). preemption: 0/2 nodes are available: 1 No preemption victims found for incoming pod, 1 Preemption is not helpful for scheduling.
+3m38s       Warning   FailedScheduling        pod/high-skills-8nvzd                  0/2 nodes are available: 1 Insufficient cpu, 1 node(s) had untolerated taint(s). preemption: found a potential placement for pod on node hh-worker, preempting 1 victims
+3m38s       Normal    Killing                 pod/low-burn-29pgl                     Stopping container burn
+3m38s       Normal    SuccessfulCreate        job/high-skills                        Created pod: high-skills-8nvzd
+3m38s       Normal    SuccessfulCreate        job/low-burn                           Created pod: low-burn-29pgl
+3m38s       Normal    Scheduled               pod/low-burn-29pgl                     Successfully assigned hh/low-burn-29pgl to hh-worker
+3m38s       Normal    Pulled                  pod/low-burn-29pgl                     Container image "skill-pairs:1.0" already present on machine and can be accessed by the pod
+3m38s       Normal    Created                 pod/low-burn-29pgl                     Container created
+3m38s       Normal    Started                 pod/low-burn-29pgl                     Container started
+3m38s       Normal    Preempted               pod/low-burn-29pgl                     Preempted by pod 8a870b72-7297-4d20-b216-12115902fa29 on node hh-worker
+3m8s        Normal    Scheduled               pod/high-skills-8nvzd                  Successfully assigned hh/high-skills-8nvzd to hh-worker
+3m7s        Normal    Pulled                  pod/high-skills-8nvzd                  Container image "skill-pairs:1.0" already present on machine and can be accessed by the pod
+3m7s        Normal    Started                 pod/high-skills-8nvzd                  Container started
+3m7s        Normal    Created                 pod/high-skills-8nvzd                  Container created
+3m4s        Normal    Completed               job/high-skills                        Job completed
+2m58s       Normal    Pulled                  pod/low-burn-ztxgk                     Container image "skill-pairs:1.0" already present on machine and can be accessed by the pod
+2m58s       Normal    Started                 pod/low-burn-ztxgk                     Container started
+2m58s       Normal    SuccessfulCreate        job/low-burn                           Created pod: low-burn-ztxgk
+2m58s       Normal    Scheduled               pod/low-burn-ztxgk                     Successfully assigned hh/low-burn-ztxgk to hh-worker
+2m58s       Normal    Created                 pod/low-burn-ztxgk                     Container created
+2m15s       Normal    Completed               job/low-burn                           Job completed
+84s         Normal    Scheduled               pod/low-burn-rzg4h                     Successfully assigned hh/low-burn-rzg4h to hh-worker
+84s         Normal    Preempted               pod/low-burn-rzg4h                     Preempted by pod eb862236-7c85-469e-8e2a-1145b0dfb59d on node hh-worker
+84s         Normal    Pulled                  pod/low-burn-rzg4h                     Container image "skill-pairs:1.0" already present on machine and can be accessed by the pod
+84s         Normal    SuccessfulCreate        job/low-burn                           Created pod: low-burn-rzg4h
+84s         Normal    Created                 pod/low-burn-rzg4h                     Container created
+84s         Normal    SuccessfulCreate        job/high-skills                        Created pod: high-skills-ctnbd
+84s         Normal    Started                 pod/low-burn-rzg4h                     Container started
+84s         Warning   FailedScheduling        pod/high-skills-ctnbd                  0/2 nodes are available: 1 Insufficient cpu, 1 node(s) had untolerated taint(s). preemption: found a potential placement for pod on node hh-worker, preempting 1 victims
+83s         Normal    Killing                 pod/low-burn-rzg4h                     Stopping container burn
+53s         Normal    Scheduled               pod/high-skills-ctnbd                  Successfully assigned hh/high-skills-ctnbd to hh-worker
+53s         Normal    Pulled                  pod/high-skills-ctnbd                  Container image "skill-pairs:1.0" already present on machine and can be accessed by the pod
+53s         Normal    Created                 pod/high-skills-ctnbd                  Container created
+53s         Normal    Started                 pod/high-skills-ctnbd                  Container started
+49s         Normal    Completed               job/high-skills                        Job completed
+43s         Normal    SuccessfulCreate        job/low-burn                           Created pod: low-burn-g2gwj
+43s         Normal    Started                 pod/low-burn-g2gwj                     Container started
+43s         Normal    Scheduled               pod/low-burn-g2gwj                     Successfully assigned hh/low-burn-g2gwj to hh-worker
+43s         Normal    Created                 pod/low-burn-g2gwj                     Container created
+43s         Normal    Pulled                  pod/low-burn-g2gwj                     Container image "skill-pairs:1.0" already present on machine and can be accessed by the pod
+0s          Normal    Completed               job/low-burn                           Job completed

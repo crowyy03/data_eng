@@ -1,0 +1,24 @@
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: skill-merge
+  namespace: hh
+spec:
+  backoffLimit: 0
+  template:
+    spec:
+      restartPolicy: Never
+      containers:
+        - name: merge
+          image: skill-pairs:1.0
+          imagePullPolicy: Never
+          args: ["merge", "--out", "results/devops/k8s/parallel"]
+          env:
+            - name: S3_ENDPOINT
+              value: http://rustfs.hh.svc.cluster.local:9000
+          envFrom:
+            - secretRef:
+                name: s3-creds
+          resources:
+            requests: {cpu: "500m", memory: "80Mi"}
+            limits: {cpu: "1", memory: "80Mi"}

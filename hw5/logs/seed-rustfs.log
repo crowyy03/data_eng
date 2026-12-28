@@ -1,0 +1,5 @@
+### pod/seed-rustfs-hhwsg
+http://host.docker.internal:9000/hh-lake/raw/hh_vacancies.jsonl -> http://rustfs.hh.svc.cluster.local:9000/hh-lake/raw/hh_vacancies.jsonl: 54994037 байт
+http://host.docker.internal:9000/hh-lake/results/devops/duckdb/stack_1.csv -> http://rustfs.hh.svc.cluster.local:9000/hh-lake/results/devops/duckdb/stack_1.csv: 4430 байт
+http://host.docker.internal:9000/hh-lake/results/devops/duckdb/stack_2.csv -> http://rustfs.hh.svc.cluster.local:9000/hh-lake/results/devops/duckdb/stack_2.csv: 73160 байт
+http://host.docker.internal:9000/hh-lake/results/devops/duckdb/stack_3.csv -> http://rustfs.hh.svc.cluster.local:9000/hh-lake/results/devops/duckdb/stack_3.csv: 515390 байт

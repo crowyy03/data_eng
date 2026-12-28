@@ -1,0 +1,24 @@
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: seed-rustfs
+  namespace: hh
+spec:
+  backoffLimit: 0
+  template:
+    spec:
+      restartPolicy: Never
+      containers:
+        - name: seed
+          image: skill-pairs:1.0
+          imagePullPolicy: Never
+          args: ["seed", "--source", "http://host.docker.internal:9000"]
+          env:
+            - name: S3_ENDPOINT
+              value: http://rustfs.hh.svc.cluster.local:9000
+          envFrom:
+            - secretRef:
+                name: s3-creds
+          resources:
+            requests: {cpu: "250m", memory: "336Mi"}
+            limits: {cpu: "1", memory: "336Mi"}

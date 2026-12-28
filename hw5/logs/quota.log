@@ -1,0 +1,37 @@
+Name:            hh-quota
+Namespace:       hh-quota
+Resource         Used  Hard
+--------         ----  ----
+limits.cpu       0     2
+limits.memory    0     256Mi
+pods             0     4
+requests.cpu     0     1
+requests.memory  0     256Mi
+LAST SEEN   TYPE      REASON             OBJECT                          MESSAGE
+12s         Normal    Scheduled          pod/skill-parts-quota-2-rh9vj   Successfully assigned hh-quota/skill-parts-quota-2-rh9vj to hh-worker
+12s         Normal    SuccessfulCreate   job/skill-parts-quota           Created pod: skill-parts-quota-2-rh9vj
+12s         Warning   FailedCreate       job/skill-parts-quota           Error creating: pods "skill-parts-quota-1-cmsn5" is forbidden: exceeded quota: hh-quota, requested: limits.cpu=1,requests.cpu=500m, used: limits.cpu=2,requests.cpu=1, limited: limits.cpu=2,requests.cpu=1
+12s         Normal    Scheduled          pod/skill-parts-quota-0-9hcht   Successfully assigned hh-quota/skill-parts-quota-0-9hcht to hh-worker
+12s         Normal    SuccessfulCreate   job/skill-parts-quota           Created pod: skill-parts-quota-0-9hcht
+11s         Normal    Pulled             pod/skill-parts-quota-2-rh9vj   Container image "skill-pairs:1.0" already present on machine and can be accessed by the pod
+11s         Normal    Pulled             pod/skill-parts-quota-0-9hcht   Container image "skill-pairs:1.0" already present on machine and can be accessed by the pod
+11s         Normal    Created            pod/skill-parts-quota-0-9hcht   Container created
+11s         Warning   FailedCreate       job/skill-parts-quota           Error creating: pods "skill-parts-quota-1-tt58d" is forbidden: exceeded quota: hh-quota, requested: limits.cpu=1,requests.cpu=500m, used: limits.cpu=2,requests.cpu=1, limited: limits.cpu=2,requests.cpu=1
+11s         Normal    Created            pod/skill-parts-quota-2-rh9vj   Container created
+11s         Normal    Started            pod/skill-parts-quota-2-rh9vj   Container started
+11s         Normal    Started            pod/skill-parts-quota-0-9hcht   Container started
+10s         Warning   FailedCreate       job/skill-parts-quota           Error creating: pods "skill-parts-quota-1-mqth9" is forbidden: exceeded quota: hh-quota, requested: limits.cpu=1,requests.cpu=500m, used: limits.cpu=2,requests.cpu=1, limited: limits.cpu=2,requests.cpu=1
+9s          Normal    Scheduled          pod/skill-parts-quota-1-vjr9k   Successfully assigned hh-quota/skill-parts-quota-1-vjr9k to hh-worker
+9s          Normal    SuccessfulCreate   job/skill-parts-quota           Created pod: skill-parts-quota-3-4jm29
+9s          Normal    SuccessfulCreate   job/skill-parts-quota           Created pod: skill-parts-quota-1-vjr9k
+9s          Normal    Scheduled          pod/skill-parts-quota-3-4jm29   Successfully assigned hh-quota/skill-parts-quota-3-4jm29 to hh-worker
+8s          Normal    Pulled             pod/skill-parts-quota-3-4jm29   Container image "skill-pairs:1.0" already present on machine and can be accessed by the pod
+8s          Normal    Started            pod/skill-parts-quota-3-4jm29   Container started
+8s          Normal    Created            pod/skill-parts-quota-3-4jm29   Container created
+8s          Normal    Started            pod/skill-parts-quota-1-vjr9k   Container started
+8s          Normal    Created            pod/skill-parts-quota-1-vjr9k   Container created
+8s          Normal    Pulled             pod/skill-parts-quota-1-vjr9k   Container image "skill-pairs:1.0" already present on machine and can be accessed by the pod
+6s          Warning   FailedCreate       job/over-quota                  Error creating: pods "over-quota-psnbw" is forbidden: exceeded quota: hh-quota, requested: limits.cpu=4,limits.memory=336Mi,requests.cpu=4,requests.memory=336Mi, used: limits.cpu=0,limits.memory=0,requests.cpu=0,requests.memory=0, limited: limits.cpu=2,limits.memory=256Mi,requests.cpu=1,requests.memory=256Mi
+6s          Normal    Completed          job/skill-parts-quota           Job completed
+5s          Warning   FailedCreate       job/over-quota                  Error creating: pods "over-quota-rdrfw" is forbidden: exceeded quota: hh-quota, requested: limits.cpu=4,limits.memory=336Mi,requests.cpu=4,requests.memory=336Mi, used: limits.cpu=0,limits.memory=0,requests.cpu=0,requests.memory=0, limited: limits.cpu=2,limits.memory=256Mi,requests.cpu=1,requests.memory=256Mi
+2s          Warning   FailedCreate       job/over-quota                  Error creating: pods "over-quota-rxwbm" is forbidden: exceeded quota: hh-quota, requested: limits.cpu=4,limits.memory=336Mi,requests.cpu=4,requests.memory=336Mi, used: limits.cpu=0,limits.memory=0,requests.cpu=0,requests.memory=0, limited: limits.cpu=2,limits.memory=256Mi,requests.cpu=1,requests.memory=256Mi

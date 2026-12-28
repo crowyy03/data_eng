@@ -1,0 +1,2995 @@
+skill_1,skill_2,vacancies
+Docker,Linux,69
+Ansible,Linux,64
+Docker,Kubernetes,59
+Kubernetes,Linux,59
+Bash,Linux,50
+Ansible,Kubernetes,48
+Linux,Python,47
+DevOps,Linux,46
+Grafana,Linux,43
+Ansible,Docker,42
+Bash,Python,41
+Linux,PostgreSQL,41
+Docker,PostgreSQL,40
+DevOps,Docker,38
+Grafana,Prometheus,37
+Ansible,Bash,36
+Ansible,Grafana,35
+Kubernetes,PostgreSQL,35
+Docker,Python,34
+Grafana,Kubernetes,34
+Linux,Prometheus,34
+Ansible,Python,33
+Kubernetes,Prometheus,33
+Ansible,DevOps,32
+DevOps,Kubernetes,32
+Git,Linux,32
+Jenkins,Linux,32
+Bash,Kubernetes,30
+CI/CD,Linux,30
+Ansible,PostgreSQL,29
+Ansible,Terraform,29
+Kubernetes,Python,29
+Ansible,ELK,27
+Ansible,Prometheus,27
+CI/CD,Docker,27
+CI/CD,Kubernetes,27
+Bash,Docker,26
+CI/CD,Python,26
+Docker,Grafana,26
+Docker,Jenkins,26
+Linux,Администрирование серверов Linux,26
+Bash,Grafana,25
+ELK,Linux,25
+Jenkins,Kubernetes,25
+Jenkins,Python,25
+Linux,Zabbix,25
+DevOps,Python,24
+Docker,Администрирование серверов Linux,24
+Gitlab,Linux,24
+Kubernetes,Zabbix,24
+Linux,Terraform,24
+DevOps,PostgreSQL,23
+ELK,Grafana,23
+ELK,Kubernetes,23
+Docker,Gitlab,22
+Grafana,PostgreSQL,22
+Kubernetes,Terraform,22
+PostgreSQL,Python,22
+Ansible,Jenkins,21
+Ansible,Zabbix,21
+Bash,CI/CD,21
+CI/CD,DevOps,21
+CI/CD,PostgreSQL,21
+Git,Python,21
+Gitlab,Kubernetes,21
+Grafana,Python,21
+Ansible,CI/CD,20
+Ansible,Gitlab,20
+Bash,ELK,19
+Bash,PostgreSQL,19
+DevOps,Gitlab,19
+Docker,Prometheus,19
+ELK,Prometheus,19
+Linux,Nginx,19
+Bash,DevOps,18
+Bash,Prometheus,18
+DevOps,Grafana,18
+DevOps,Jenkins,18
+Git,PostgreSQL,18
+Grafana,Zabbix,18
+Linux,SQL,18
+Bash,Git,17
+Bash,Zabbix,17
+CI/CD,Jenkins,17
+DevOps,SQL,17
+Docker,ELK,17
+Docker,Git,17
+ELK,PostgreSQL,17
+Git,Kubernetes,17
+Grafana,Terraform,17
+Jenkins,PostgreSQL,17
+PostgreSQL,SQL,17
+Python,Администрирование серверов Linux,17
+Ansible,Git,16
+Ansible,SQL,16
+Bash,Terraform,16
+DevOps,Git,16
+Docker,SQL,16
+Git,Grafana,16
+Git,Jenkins,16
+Kafka,Kubernetes,16
+Kafka,PostgreSQL,16
+Kubernetes,Администрирование серверов Linux,16
+PostgreSQL,Prometheus,16
+PostgreSQL,Администрирование серверов Linux,16
+Ansible,Администрирование серверов Linux,15
+DevOps,Администрирование серверов Linux,15
+Docker,Zabbix,15
+Prometheus,Terraform,15
+Bash,Jenkins,14
+CI/CD,Администрирование серверов Linux,14
+DevOps,Prometheus,14
+Docker,Nginx,14
+ELK,Terraform,14
+ELK,Zabbix,14
+Elasticsearch,Grafana,14
+Elasticsearch,Linux,14
+Kafka,Linux,14
+Kubernetes,Nginx,14
+Prometheus,Zabbix,14
+Terraform,Zabbix,14
+Ansible,Elasticsearch,13
+Ansible,Nginx,13
+CI/CD,Grafana,13
+DevOps,ELK,13
+Docker,Kafka,13
+Docker,Terraform,13
+ELK,Python,13
+Elasticsearch,Kubernetes,13
+Gitlab,Grafana,13
+Gitlab,PostgreSQL,13
+Grafana,Jenkins,13
+Jenkins,SQL,13
+Bash,Elasticsearch,12
+Bash,Администрирование серверов Linux,12
+CI/CD,ELK,12
+DevOps,Terraform,12
+Gitlab,Prometheus,12
+Grafana,SQL,12
+Kubernetes,SQL,12
+Nginx,PostgreSQL,12
+Python,Terraform,12
+Python,Zabbix,12
+SQL,Администрирование серверов Linux,12
+Git,Zabbix,11
+Grafana,Администрирование серверов Linux,11
+Jenkins,Prometheus,11
+Linux,MySQL,11
+PostgreSQL,Zabbix,11
+Ansible,MySQL,10
+Bash,Gitlab,10
+DevOps,Kafka,10
+ELK,Elasticsearch,10
+ELK,Jenkins,10
+ELK,SQL,10
+Elasticsearch,Prometheus,10
+Git,Gitlab,10
+Git,SQL,10
+Java,Kubernetes,10
+Jenkins,Terraform,10
+Jenkins,Администрирование серверов Linux,10
+Kubernetes,Redis,10
+Linux,Ubuntu,10
+MS SQL,PostgreSQL,10
+Nginx,Администрирование серверов Linux,10
+Prometheus,Python,10
+Ansible,Kafka,9
+Ansible,Redis,9
+Bash,Java,9
+Bash,TeamCity,9
+CI/CD,Terraform,9
+Docker,MS SQL,9
+ELK,Git,9
+ELK,Администрирование серверов Linux,9
+Gitlab,Jenkins,9
+Gitlab,Python,9
+Gitlab,SQL,9
+Gitlab,Администрирование серверов Linux,9
+Grafana,Kafka,9
+Grafana,Nginx,9
+Java,Linux,9
+Kafka,Prometheus,9
+MySQL,PostgreSQL,9
+Nginx,Python,9
+PostgreSQL,Terraform,9
+Prometheus,SQL,9
+AWS,Ansible,8
+AWS,Docker,8
+Ansible,Java,8
+Ansible,RabbitMQ,8
+Ansible,TeamCity,8
+Bash,GitLab CI,8
+Bash,Nginx,8
+CI/CD,Zabbix,8
+DevOps,TCP/IP,8
+Docker,MongoDB,8
+Docker,RabbitMQ,8
+Elasticsearch,Zabbix,8
+Git,Kafka,8
+Git,MySQL,8
+Git,Prometheus,8
+GitLab CI,Linux,8
+GitLab CI,Python,8
+Gitlab,Kafka,8
+Grafana,Java,8
+Grafana,Redis,8
+Java,Prometheus,8
+Java,Terraform,8
+Java,Zabbix,8
+Jenkins,Kafka,8
+Jenkins,Zabbix,8
+Kubernetes,MySQL,8
+Linux,RabbitMQ,8
+Linux,Redis,8
+MS SQL,SQL,8
+MongoDB,PostgreSQL,8
+Nginx,Zabbix,8
+Prometheus,Redis,8
+Python,SQL,8
+SQL,Terraform,8
+Terraform,Администрирование серверов Linux,8
+Zabbix,Администрирование серверов Linux,8
+AWS,Linux,7
+AWS,PostgreSQL,7
+AWS,Python,7
+Ansible,GitLab CI,7
+Ansible,MongoDB,7
+Bash,Redis,7
+CI/CD,Git,7
+CI/CD,SQL,7
+DevOps,MS SQL,7
+DevOps,MySQL,7
+DevOps,Nginx,7
+DevOps,Ubuntu,7
+Docker,MySQL,7
+Docker,TCP/IP,7
+Docker,Ubuntu,7
+ELK,Java,7
+ELK,Kafka,7
+ELK,Redis,7
+Elasticsearch,Java,7
+Elasticsearch,Redis,7
+Elasticsearch,Terraform,7
+Git,MS SQL,7
+Grafana,MS SQL,7
+Grafana,MongoDB,7
+Grafana,MySQL,7
+Grafana,RabbitMQ,7
+Java,Redis,7
+Jenkins,MySQL,7
+Kafka,SQL,7
+Kubernetes,MS SQL,7
+Kubernetes,MongoDB,7
+Kubernetes,RabbitMQ,7
+Kubernetes,TCP/IP,7
+Linux,MS SQL,7
+Linux,MongoDB,7
+Linux,TCP/IP,7
+Linux,TeamCity,7
+MongoDB,Prometheus,7
+MySQL,Prometheus,7
+PostgreSQL,TCP/IP,7
+PostgreSQL,Ubuntu,7
+Python,TeamCity,7
+Redis,Terraform,7
+Redis,Zabbix,7
+AWS,Bash,6
+AWS,DevOps,6
+AWS,Terraform,6
+Ansible,MS SQL,6
+Ansible,Базы данных,6
+Bash,Ubuntu,6
+CI/CD,Gitlab,6
+CI/CD,Kafka,6
+CI/CD,MS SQL Server,6
+CI/CD,Nginx,6
+CI/CD,Prometheus,6
+CI/CD,Ubuntu,6
+DevOps,RabbitMQ,6
+DevOps,Базы данных,6
+Docker,Базы данных,6
+ELK,GitLab CI,6
+ELK,Gitlab,6
+ELK,MS SQL,6
+ELK,MongoDB,6
+ELK,RabbitMQ,6
+Git,TCP/IP,6
+GitLab CI,TeamCity,6
+Gitlab,MS SQL,6
+Gitlab,MySQL,6
+Gitlab,Nginx,6
+Gitlab,RabbitMQ,6
+Gitlab,Zabbix,6
+Gitlab,Базы данных,6
+Grafana,TCP/IP,6
+Jenkins,MS SQL,6
+Jenkins,MS SQL Server,6
+Jenkins,Nginx,6
+Jenkins,TCP/IP,6
+Jenkins,Базы данных,6
+Kafka,MongoDB,6
+Kafka,RabbitMQ,6
+Kubernetes,Базы данных,6
+Linux,MS SQL Server,6
+MS SQL,MySQL,6
+MS SQL,TCP/IP,6
+MS SQL Server,Администрирование серверов Linux,6
+MongoDB,RabbitMQ,6
+MongoDB,SQL,6
+MySQL,Nginx,6
+MySQL,SQL,6
+Nginx,Prometheus,6
+Nginx,Terraform,6
+PostgreSQL,RabbitMQ,6
+PowerShell,Python,6
+Prometheus,RabbitMQ,6
+Prometheus,Администрирование серверов Linux,6
+Python,Ubuntu,6
+SQL,TCP/IP,6
+SQL,Базы данных,6
+Ubuntu,Администрирование серверов Linux,6
+AWS,CI/CD,5
+AWS,ELK,5
+AWS,Jenkins,5
+AWS,Kubernetes,5
+Ansible,ClickHouse,5
+Ansible,TCP/IP,5
+Ansible,Ubuntu,5
+Bash,PowerShell,5
+Bash,SQL,5
+CentOS,Linux,5
+CentOS,Ubuntu,5
+ClickHouse,DevOps,5
+ClickHouse,Docker,5
+ClickHouse,ELK,5
+ClickHouse,Git,5
+ClickHouse,Gitlab,5
+ClickHouse,Grafana,5
+ClickHouse,Jenkins,5
+ClickHouse,Kafka,5
+ClickHouse,Kubernetes,5
+ClickHouse,Linux,5
+ClickHouse,MS SQL,5
+ClickHouse,MongoDB,5
+ClickHouse,MySQL,5
+ClickHouse,PostgreSQL,5
+ClickHouse,Prometheus,5
+ClickHouse,RabbitMQ,5
+ClickHouse,SQL,5
+ClickHouse,TCP/IP,5
+ClickHouse,Базы данных,5
+DevOps,MongoDB,5
+Docker,GitLab,5
+Docker,TeamCity,5
+Docker,СУБД,5
+ELK,MySQL,5
+ELK,TCP/IP,5
+ELK,TeamCity,5
+ELK,Базы данных,5
+Elasticsearch,PostgreSQL,5
+Git,MongoDB,5
+Git,Nginx,5
+Git,Node.js,5
+Git,RabbitMQ,5
+Git,TeamCity,5
+Git,Администрирование серверов Linux,5
+Git,Базы данных,5
+GitLab CI,Grafana,5
+GitLab CI,Kubernetes,5
+Gitlab,MongoDB,5
+Gitlab,TCP/IP,5
+Grafana,Sentry,5
+Grafana,Базы данных,5
+Groovy,Jenkins,5
+IaC,Linux,5
+Jenkins,MongoDB,5
+Jenkins,RabbitMQ,5
+Kafka,MS SQL,5
+Kafka,MySQL,5
+Kafka,TCP/IP,5
+Kafka,Базы данных,5
+Linux,Sentry,5
+Linux,Базы данных,5
+Linux,СУБД,5
+MS SQL,MongoDB,5
+MS SQL,Prometheus,5
+MS SQL,RabbitMQ,5
+MS SQL,Базы данных,5
+MongoDB,MySQL,5
+MongoDB,TCP/IP,5
+MongoDB,Базы данных,5
+MySQL,RabbitMQ,5
+MySQL,TCP/IP,5
+MySQL,Базы данных,5
+Node.js,Zabbix,5
+PostgreSQL,TeamCity,5
+PostgreSQL,Базы данных,5
+Prometheus,TCP/IP,5
+Prometheus,Базы данных,5
+RabbitMQ,SQL,5
+RabbitMQ,TCP/IP,5
+RabbitMQ,Базы данных,5
+TCP/IP,Базы данных,5
+AWS,CentOS,4
+AWS,MS SQL Server,4
+AWS,SQL,4
+AWS,Ubuntu,4
+AWS,Ubuntu Server,4
+AWS,Администрирование серверов Linux,4
+Ansible,CentOS,4
+Ansible,Diamond,4
+Ansible,Filebeat,4
+Ansible,Graphite,4
+Ansible,MS SQL Server,4
+Ansible,PHP,4
+Ansible,Sentry,4
+Ansible,Telegraf,4
+Ansible,Ubuntu Server,4
+Atlassian Jira,Linux,4
+Bash,CentOS,4
+Bash,Diamond,4
+Bash,Filebeat,4
+Bash,Graphite,4
+Bash,Kafka,4
+Bash,MS SQL Server,4
+Bash,Sentry,4
+Bash,Telegraf,4
+Bash,Ubuntu Server,4
+CI/CD,CentOS,4
+CI/CD,Elasticsearch,4
+CI/CD,GitLab CI,4
+CI/CD,PowerShell,4
+CI/CD,Ubuntu Server,4
+CentOS,DevOps,4
+CentOS,Docker,4
+CentOS,ELK,4
+CentOS,Jenkins,4
+CentOS,MS SQL Server,4
+CentOS,PostgreSQL,4
+CentOS,Python,4
+CentOS,SQL,4
+CentOS,Terraform,4
+CentOS,Ubuntu Server,4
+CentOS,Администрирование серверов Linux,4
+DevOps,MS SQL Server,4
+DevOps,Ubuntu Server,4
+DevOps,Zabbix,4
+Diamond,Filebeat,4
+Diamond,Git,4
+Diamond,GitLab CI,4
+Diamond,Grafana,4
+Diamond,Graphite,4
+Diamond,Linux,4
+Diamond,Python,4
+Diamond,Sentry,4
+Diamond,TeamCity,4
+Diamond,Telegraf,4
+Docker,Elasticsearch,4
+Docker,GitLab CI,4
+Docker,Groovy,4
+Docker,MS SQL Server,4
+Docker,OpenStack,4
+Docker,PowerShell,4
+Docker,Ubuntu Server,4
+ELK,MS SQL Server,4
+ELK,Ubuntu,4
+ELK,Ubuntu Server,4
+Elasticsearch,Git,4
+Elasticsearch,Python,4
+Filebeat,Git,4
+Filebeat,GitLab CI,4
+Filebeat,Grafana,4
+Filebeat,Graphite,4
+Filebeat,Linux,4
+Filebeat,Python,4
+Filebeat,Sentry,4
+Filebeat,TeamCity,4
+Filebeat,Telegraf,4
+Git,GitLab CI,4
+Git,Graphite,4
+Git,Sentry,4
+Git,Telegraf,4
+GitLab,PostgreSQL,4
+GitLab CI,Graphite,4
+GitLab CI,PostgreSQL,4
+GitLab CI,Sentry,4
+GitLab CI,Telegraf,4
+Gitlab,Terraform,4
+Golang,Kubernetes,4
+Grafana,Graphite,4
+Grafana,TeamCity,4
+Grafana,Telegraf,4
+Graphite,Linux,4
+Graphite,Python,4
+Graphite,Sentry,4
+Graphite,TeamCity,4
+Graphite,Telegraf,4
+Groovy,Linux,4
+Groovy,Python,4
+JavaScript,Node.js,4
+JavaScript,Python,4
+Jenkins,Ubuntu,4
+Jenkins,Ubuntu Server,4
+Kafka,Python,4
+Kafka,Zabbix,4
+Kubernetes,Node.js,4
+Kubernetes,PowerShell,4
+Kubernetes,СУБД,4
+Linux,OpenStack,4
+Linux,PHP,4
+Linux,Telegraf,4
+Linux,Ubuntu Server,4
+Linux,VMware,4
+MS SQL Server,PostgreSQL,4
+MS SQL Server,Python,4
+MS SQL Server,SQL,4
+MS SQL Server,Terraform,4
+MS SQL Server,Ubuntu,4
+MS SQL Server,Ubuntu Server,4
+MySQL,PHP,4
+MySQL,Python,4
+MySQL,Terraform,4
+Nginx,PHP,4
+Node.js,Python,4
+PHP,Terraform,4
+PostgreSQL,Redis,4
+PostgreSQL,Ubuntu Server,4
+PostgreSQL,СУБД,4
+Python,Sentry,4
+Python,Telegraf,4
+Python,Ubuntu Server,4
+SQL,Ubuntu,4
+SQL,Ubuntu Server,4
+Sentry,TeamCity,4
+Sentry,Telegraf,4
+TeamCity,Telegraf,4
+Terraform,Ubuntu,4
+Terraform,Ubuntu Server,4
+Ubuntu,Ubuntu Server,4
+Ubuntu Server,Администрирование серверов Linux,4
+Ansible,Golang,3
+Ansible,PowerShell,3
+Ansible,VMware,3
+Ansible,Администрирование серверов Windows,3
+Ansible,СУБД,3
+Astra Linux,Linux,3
+Atlassian Confluence,Linux,3
+Azure,Python,3
+Bash,Helm,3
+Bash,OpenStack,3
+Bash,Администрирование серверов Windows,3
+CI/CD,IaC,3
+CI/CD,ORACLE,3
+CI/CD,TeamCity,3
+CI/CD,Unix,3
+CI/CD,Администрирование серверов Windows,3
+CMake,Linux,3
+CMake,Python,3
+Debian,Linux,3
+Debian,PostgreSQL,3
+DevOps,Elasticsearch,3
+DevOps,Администрирование,3
+Diamond,ELK,3
+Diamond,Elasticsearch,3
+Docker,Golang,3
+Docker,Redis,3
+Docker,Yandex Cloud,3
+Docker-compose,Linux,3
+ELK,Filebeat,3
+ELK,Graphite,3
+ELK,PowerShell,3
+ELK,Sentry,3
+ELK,Telegraf,3
+Elasticsearch,Filebeat,3
+Elasticsearch,GitLab CI,3
+Elasticsearch,Graphite,3
+Elasticsearch,Kibana,3
+Elasticsearch,Sentry,3
+Elasticsearch,TeamCity,3
+Elasticsearch,Telegraf,3
+Git,JavaScript,3
+Git,Terraform,3
+Git,devops,3
+GitLab,Grafana,3
+GitLab,Kubernetes,3
+GitLab CI,Nginx,3
+Gitlab CI,Kubernetes,3
+Grafana,Helm,3
+Grafana,Loki,3
+Helm,Linux,3
+Helm,Python,3
+IaC,Jenkins,3
+JavaScript,Jenkins,3
+JavaScript,Kubernetes,3
+JavaScript,Zabbix,3
+JavaScript,devops,3
+JavaScript,Администрирование серверов Linux,3
+Jenkins,Node.js,3
+Jenkins,ORACLE,3
+Jenkins,devops,3
+Kibana,Kubernetes,3
+Kibana,Prometheus,3
+Kubernetes,TeamCity,3
+Kubernetes,devops,3
+Linux,ORACLE,3
+Linux,Proxmox,3
+Linux,Yandex Cloud,3
+Linux,k8s,3
+Linux,Ответственность,3
+MS SQL,Администрирование серверов Linux,3
+MySQL,Zabbix,3
+Nginx,PowerShell,3
+Nginx,TCP/IP,3
+Nginx,TeamCity,3
+Node.js,devops,3
+Node.js,Администрирование серверов Linux,3
+ORACLE,PostgreSQL,3
+ORACLE,Администрирование серверов Linux,3
+OpenStack,Python,3
+PostgreSQL,REST API,3
+PostgreSQL,VMware,3
+PostgreSQL,kafka,3
+PowerShell,Администрирование серверов Linux,3
+Python,REST API,3
+Python,devops,3
+Python,СУБД,3
+SQL,Zabbix,3
+TCP/IP,Zabbix,3
+Zabbix,devops,3
+devops,Администрирование серверов Linux,3
+AWS,Prometheus,2
+AWS,VMware,2
+AWS,СУБД,2
+Ansible,Apache Tomcat,2
+Ansible,Astra Linux,2
+Ansible,Barman,2
+Ansible,Bitbucket,2
+Ansible,GitLab,2
+Ansible,Gitlab CI,2
+Ansible,Go,2
+Ansible,Hadoop,2
+Ansible,Helm,2
+Ansible,IaC,2
+Ansible,Node.js,2
+Ansible,OpenStack,2
+Ansible,Proxmox,2
+Ansible,Puppet,2
+Ansible,Vault,2
+Ansible,Yandex Cloud,2
+Ansible,kafka,2
+Ansible,Администрирование,2
+Ansible,Администрирование ОС,2
+Apache Kafka,Kubernetes,2
+Apache Kafka,Prometheus,2
+Apache Tomcat,Linux,2
+Astra Linux,Docker,2
+Astra Linux,Kubernetes,2
+Astra Linux,PostgreSQL,2
+Astra Linux,Ubuntu,2
+Atlassian Confluence,Atlassian Jira,2
+Atlassian Confluence,Bash,2
+Atlassian Confluence,Docker,2
+Atlassian Confluence,Gitlab,2
+Atlassian Confluence,Kubernetes,2
+Atlassian Confluence,PostgreSQL,2
+Atlassian Confluence,Администрирование серверов Linux,2
+Atlassian Jira,Bash,2
+Atlassian Jira,Git,2
+Atlassian Jira,Gitlab,2
+Atlassian Jira,Jenkins,2
+Atlassian Jira,Kubernetes,2
+Azure,CI/CD,2
+Azure,DevOps,2
+Azure,Git,2
+Azure,MySQL,2
+Azure,PostgreSQL,2
+Azure DevOps,CI/CD,2
+Azure DevOps,CircleCI,2
+Azure DevOps,IaC,2
+Azure DevOps,Jenkins,2
+Azure DevOps,Linux,2
+Azure DevOps,MS SQL Server,2
+Azure DevOps,ORACLE,2
+Azure DevOps,Администрирование серверов Linux,2
+Barman,Grafana,2
+Barman,PostgreSQL,2
+Bash,CMake,2
+Bash,Gitlab CI,2
+Bash,Kibana,2
+Bash,MySQL,2
+Bash,PHP,2
+Bash,Shell Scripting,2
+Bash,TCP/IP,2
+Bash,VMware,2
+Bash,Yandex Cloud,2
+Bash,kafka,2
+Bash,Администрирование ОС,2
+Bash,СУБД,2
+CI/CD,CircleCI,2
+CI/CD,Gitlab CI,2
+CI/CD,Helm,2
+CI/CD,Kibana,2
+CI/CD,MySQL,2
+CI/CD,OpenShift,2
+CI/CD,REST API,2
+CI/CD,TCP/IP,2
+CI/CD,k8s,2
+CI/CD,Администрирование ОС,2
+CI/CD,Сontainerd,2
+CI/CD,СУБД,2
+CMake,Docker,2
+Camunda,Java,2
+Camunda BPM,Docker,2
+Camunda BPM,Embedded Camunda,2
+Camunda BPM,Kubernetes,2
+Camunda BPM,MS Azure DevOps Server,2
+Camunda BPM,Python,2
+Ci/CD,IaC,2
+Ci/CD,Linux,2
+Ci/CD,NETWORK,2
+Ci/CD,devops,2
+Ci/CD,СУБД,2
+CircleCI,IaC,2
+CircleCI,Jenkins,2
+CircleCI,Linux,2
+CircleCI,MS SQL Server,2
+CircleCI,ORACLE,2
+CircleCI,Администрирование серверов Linux,2
+Clickhouse,Kubernetes,2
+Debian,Grafana,2
+Debian,Kubernetes,2
+Debian,Python,2
+Debian,Ubuntu,2
+DevOps,GitLab,2
+DevOps,Golang,2
+DevOps,Helm,2
+DevOps,Loki,2
+DevOps,OpenStack,2
+DevOps,PowerShell,2
+DevOps,Redis,2
+DevOps,Unix,2
+DevOps,k8s,2
+Docker,Docker-compose,2
+Docker,Embedded Camunda,2
+Docker,Go,2
+Docker,Java,2
+Docker,MS Azure DevOps Server,2
+Docker,Node.js,2
+Docker,PHP,2
+Docker,PXE,2
+Docker,Proxmox,2
+Docker,Puppet,2
+Docker,Shell Scripting,2
+Docker,Vault,2
+Docker,Администрирование,2
+Docker,Администрирование ОС,2
+Docker,Администрирование серверов Windows,2
+Docker,Английский язык,2
+Docker,Ответственность,2
+Docker-compose,PostgreSQL,2
+Docker-compose,Python,2
+ELK,Kibana,2
+ELK,Nginx,2
+ELK,Администрирование ОС,2
+ELK,Администрирование серверов Windows,2
+ELK,СУБД,2
+ElasticSearch,PostgreSQL,2
+ElasticSearch,Redis,2
+Elasticsearch,Nginx,2
+Elasticsearch,Unix,2
+Elasticsearch,Сontainerd,2
+Embedded Camunda,Kubernetes,2
+Embedded Camunda,MS Azure DevOps Server,2
+Embedded Camunda,Python,2
+Git,Go,2
+Git,Golang,2
+Git,docker,2
+Git,k8s,2
+Git,СУБД,2
+GitLab,Linux,2
+GitLab,Prometheus,2
+GitLab CI,PowerShell,2
+GitLab CI,Администрирование ОС,2
+GitLab CI,Администрирование серверов Linux,2
+GitLab CI,Администрирование серверов Windows,2
+Gitlab,Helm,2
+Gitlab,Loki,2
+Gitlab,Redis,2
+Gitlab,TeamCity,2
+Gitlab,СУБД,2
+Gitlab CI,Grafana,2
+Gitlab CI,Python,2
+Gitlab CI,Terraform,2
+Go,Linux,2
+Go,Python,2
+Golang,Linux,2
+Golang,Python,2
+Grafana,Kibana,2
+Grafana,OpenStack,2
+Grafana,PHP,2
+Grafana,PowerShell,2
+Grafana,Proxmox,2
+Grafana,Ubuntu,2
+Grafana,Vault,2
+Grafana,Yandex Cloud,2
+Grafana,k8s,2
+Grafana,СУБД,2
+HAProxy,Linux,2
+HAProxy,Python,2
+Hadoop,PostgreSQL,2
+Helm,K8s,2
+Helm,Prometheus,2
+IaC,Kubernetes,2
+IaC,MS SQL Server,2
+IaC,NETWORK,2
+IaC,ORACLE,2
+IaC,Python,2
+IaC,Terraform,2
+IaC,devops,2
+IaC,Администрирование серверов Linux,2
+IaC,СУБД,2
+Java,Python,2
+Jenkins,PHP,2
+Jenkins,PowerShell,2
+Jenkins,СУБД,2
+K8s,Linux,2
+Kafka,Nginx,2
+Kafka,REST API,2
+Kafka,Redis,2
+Kafka,Terraform,2
+Kafka,Администрирование серверов Linux,2
+Kibana,Linux,2
+Kibana,PostgreSQL,2
+Kibana,Python,2
+Kibana,Unix,2
+Kibana,Zabbix,2
+Kibana,Сontainerd,2
+Kubernetes,MS Azure DevOps Server,2
+Kubernetes,OpenShift,2
+Kubernetes,OpenStack,2
+Kubernetes,PHP,2
+Kubernetes,Proxmox,2
+Kubernetes,Puppet,2
+Kubernetes,Ubuntu,2
+Kubernetes,Unix,2
+Kubernetes,Администрирование ОС,2
+Kubernetes,Администрирование серверов Windows,2
+Kubernetes,Сontainerd,2
+Linux,Loki,2
+Linux,NETWORK,2
+Linux,Node.js,2
+Linux,OpenShift,2
+Linux,PXE,2
+Linux,PowerShell,2
+Linux,Shell Scripting,2
+Linux,Windows Server,2
+Linux,devops,2
+Linux,docker,2
+Linux,kafka,2
+Linux,Администрирование,2
+Linux,Администрирование серверов Windows,2
+Linux,Английский язык,2
+Loki,Prometheus,2
+Loki,Python,2
+Loki,Администрирование серверов Linux,2
+MS Azure DevOps Server,Python,2
+MS SQL,Python,2
+MS SQL,Zabbix,2
+MS SQL,СУБД,2
+MS SQL Server,ORACLE,2
+MySQL,Администрирование серверов Linux,2
+NETWORK,devops,2
+NETWORK,СУБД,2
+Nginx,Node.js,2
+Nginx,Redis,2
+Nginx,SQL,2
+Nginx,Ubuntu,2
+Nginx,Windows Server,2
+Nginx,Yandex Cloud,2
+Nginx,Администрирование ОС,2
+Nginx,Администрирование серверов Windows,2
+Node.js,PostgreSQL,2
+ORACLE,SQL,2
+OpenStack,PostgreSQL,2
+OpenStack,Prometheus,2
+PHP,Prometheus,2
+PHP,Python,2
+PHP,Zabbix,2
+PXE,Администрирование серверов Linux,2
+PXE,Ответственность,2
+PostgreSQL,PowerShell,2
+PostgreSQL,Shell Scripting,2
+PostgreSQL,Unix,2
+PostgreSQL,Vault,2
+PostgreSQL,Администрирование ОС,2
+PostgreSQL,Администрирование серверов Windows,2
+PostgreSQL,Сontainerd,2
+PowerShell,Prometheus,2
+PowerShell,TeamCity,2
+PowerShell,Администрирование ОС,2
+PowerShell,Администрирование серверов Windows,2
+Prometheus,Proxmox,2
+Prometheus,Yandex Cloud,2
+Puppet,Python,2
+Python,TCP/IP,2
+Python,VMware,2
+Python,Yandex Cloud,2
+Python,Администрирование ОС,2
+Python,Администрирование серверов Windows,2
+RabbitMQ,Zabbix,2
+SQL,СУБД,2
+Shell Scripting,Zabbix,2
+TCP/IP,Ubuntu,2
+TeamCity,Администрирование ОС,2
+TeamCity,Администрирование серверов Linux,2
+TeamCity,Администрирование серверов Windows,2
+Terraform,k8s,2
+Terraform,СУБД,2
+Unix,Администрирование серверов Linux,2
+Unix,Сontainerd,2
+Yandex Cloud,СУБД,2
+Zabbix,kafka,2
+Zabbix,СУБД,2
+devops,СУБД,2
+Администрирование,Администрирование серверов Linux,2
+Администрирование ОС,Администрирование серверов Linux,2
+Администрирование ОС,Администрирование серверов Windows,2
+Администрирование серверов Linux,Администрирование серверов Windows,2
+Администрирование серверов Linux,Ответственность,2
+Администрирование серверов Linux,СУБД,2
+1С: Предприятие,1С: Предприятие 8,1
+1С: Предприятие,1С: Управление Торговлей,1
+1С: Предприятие,Автоматизация процессов,1
+1С: Предприятие 8,1С: Управление Торговлей,1
+1С: Предприятие 8,CI/CD,1
+1С: Предприятие 8,Debian,1
+1С: Предприятие 8,Grafana,1
+1С: Предприятие 8,Hyper-V,1
+1С: Предприятие 8,Jenkins,1
+1С: Предприятие 8,Linux,1
+1С: Предприятие 8,MikroTik,1
+1С: Предприятие 8,PostgreSQL,1
+1С: Предприятие 8,Python,1
+1С: Предприятие 8,Zabbix,1
+1С: Предприятие 8,Автоматизация процессов,1
+1С: Предприятие 8,Грамотность,1
+1С: Управление Торговлей,Автоматизация процессов,1
+API,Atlassian Confluence,1
+API,CSS,1
+API,Fullstack,1
+API,HTML,1
+API,HTTP,1
+API,HTTPS,1
+API,JavaScript,1
+API,MS SQL,1
+API,Python,1
+API,REST,1
+API,SOAP,1
+API,UML,1
+API,jira,1
+ARM контроллеры,Ansi C++,1
+ARM контроллеры,IAR Embeded Workbench,1
+ARM контроллеры,Linux,1
+ARM контроллеры,"ST, Atmel",1
+ARM контроллеры,TCP-IP/Modbus TCP/Modbus RTU,1
+AWS,Apache Kafka,1
+AWS,Clickhouse,1
+AWS,Doker,1
+AWS,GO,1
+AWS,Git,1
+AWS,GitLab,1
+AWS,GitLab CI/CD,1
+AWS,Go,1
+AWS,Grafana,1
+AWS,Greenplum,1
+AWS,Hadoop,1
+AWS,IaC,1
+AWS,Kafka,1
+AWS,MS SQL,1
+AWS,NoSQL,1
+AWS,OpenStack,1
+AWS,Puppet,1
+AWS,RESTful,1
+AWS,SDN,1
+AWS,SDS,1
+AWS,Spark,1
+AWS,TPC-DS,1
+AWS,TPC-H,1
+AWS,Yandex Cloud,1
+Active Directory,DevOps,1
+Active Directory,Linux,1
+Active Directory,Администрирование серверов Windows,1
+Active Directory,Настройка серверов,1
+Airflow,Nginx,1
+Airflow,SigNoz,1
+Airflow,Terraform,1
+Airflow,k8s,1
+Alertmanager,CI/CD,1
+Alertmanager,Docker,1
+Alertmanager,ELK,1
+Alertmanager,Grafana,1
+Alertmanager,Kafka,1
+Alertmanager,Kubernetes,1
+Alertmanager,MinIO,1
+Alertmanager,MongoDB,1
+Alertmanager,ORACLE,1
+Alertmanager,PostgreSQL,1
+Alertmanager,Prometheus,1
+Alertmanager,SQL,1
+Alertmanager,Zabbix,1
+Alertmanager,Zipkin,1
+Alertmanager,Администрирование серверов Linux,1
+Ansi C++,IAR Embeded Workbench,1
+Ansi C++,Linux,1
+Ansi C++,"ST, Atmel",1
+Ansi C++,TCP-IP/Modbus TCP/Modbus RTU,1
+Ansible,Apache Maven,1
+Ansible,ArgoCD,1
+Ansible,Atlassian Confluence,1
+Ansible,Atlassian Jira,1
+Ansible,BackupPC,1
+Ansible,Bacula,1
+Ansible,Bareos,1
+Ansible,CMake,1
+Ansible,Ceph,1
+Ansible,Circle CI,1
+Ansible,Cluster Autoscaler,1
+Ansible,Computer troubleshooting,1
+Ansible,Consul,1
+Ansible,Debian,1
+Ansible,Debian GNU/Linux,1
+Ansible,Docker-compose,1
+Ansible,Doker,1
+Ansible,ElasticSearch,1
+Ansible,Etcd,1
+Ansible,FreeBSD,1
+Ansible,GO,1
+Ansible,Gerrit,1
+Ansible,GitLab CI/CD,1
+Ansible,Gitlab-CI,1
+Ansible,GitlabCI,1
+Ansible,Greenplum,1
+Ansible,HAProxy,1
+Ansible,HPA,1
+Ansible,Helm charts,1
+Ansible,Intellij IDEA,1
+Ansible,Jira,1
+Ansible,K8s,1
+Ansible,KVM,1
+Ansible,Kibana,1
+Ansible,Kustomize,1
+Ansible,Libvirtd,1
+Ansible,Loki,1
+Ansible,MSSQL,1
+Ansible,NATS,1
+Ansible,Nexus,1
+Ansible,NoSQL,1
+Ansible,OWASP,1
+Ansible,OpenNebula,1
+Ansible,OpenShift,1
+Ansible,PGBouncer,1
+Ansible,Patroni,1
+Ansible,Prometeus,1
+Ansible,Proxmox VE,1
+Ansible,RESTful,1
+Ansible,SDN,1
+Ansible,SDS,1
+Ansible,SIP,1
+Ansible,SRE,1
+Ansible,SSL\MTLS,1
+Ansible,Shell Scripting,1
+Ansible,Spark,1
+Ansible,TPC-DS,1
+Ansible,TPC-H,1
+Ansible,Traefik,1
+Ansible,Windows,1
+Ansible,apache,1
+Ansible,awx,1
+Ansible,docker compose,1
+Ansible,gitlab,1
+Ansible,k8s,1
+Ansible,keepalived,1
+Ansible,kibana,1
+Ansible,Автоматизация,1
+Ansible,Английский язык,1
+Ansible,Виртуализация,1
+Ansible,Вовлеченность в проекты,1
+Ansible,Деловое общение,1
+Ansible,Информационная безопасность,1
+Ansible,Информационные технологии,1
+Ansible,Работа в команде,1
+Ansible,Работа с базами данных,1
+Ansible,Разработка ПО,1
+Ansible,Ред ОС,1
+Ansible,Сетевые технологии,1
+Ansible,"Способность анализировать проблемы, эффективно искать пути их решения",1
+Ansible,Умение работать в условиях многозадачности,1
+Apache,Docker-compose,1
+Apache,Git,1
+Apache,Jenkins,1
+Apache,Linux,1
+Apache,ORACLE,1
+Apache,PostgreSQL,1
+Apache,Python,1
+Apache,SQL,1
+Apache,Высшее образование,1
+Apache,СУБД,1
+Apache Kafka,CI/CD,1
+Apache Kafka,Clickhouse,1
+Apache Kafka,Docker,1
+Apache Kafka,Grafana,1
+Apache Maven,Apache Tomcat,1
+Apache Maven,Bash,1
+Apache Maven,CI/CD,1
+Apache Maven,CMake,1
+Apache Maven,FreeBSD,1
+Apache Maven,Gerrit,1
+Apache Maven,Intellij IDEA,1
+Apache Maven,Jenkins,1
+Apache Maven,KVM,1
+Apache Maven,Libvirtd,1
+Apache Maven,Linux,1
+Apache Maven,NATS,1
+Apache Maven,Администрирование серверов Windows,1
+Apache Tomcat,Bash,1
+Apache Tomcat,CI/CD,1
+Apache Tomcat,CMake,1
+Apache Tomcat,DevOps,1
+Apache Tomcat,FreeBSD,1
+Apache Tomcat,Gerrit,1
+Apache Tomcat,Gitlab,1
+Apache Tomcat,Grafana,1
+Apache Tomcat,Intellij IDEA,1
+Apache Tomcat,Jenkins,1
+Apache Tomcat,KVM,1
+Apache Tomcat,Libvirtd,1
+Apache Tomcat,Loki,1
+Apache Tomcat,NATS,1
+Apache Tomcat,Nginx,1
+Apache Tomcat,Prometheus,1
+Apache Tomcat,apache,1
+Apache Tomcat,Администрирование серверов Linux,1
+Apache Tomcat,Администрирование серверов Windows,1
+Apache Tomcat,Деловое общение,1
+ArgoCD,ELK,1
+ArgoCD,Git,1
+ArgoCD,Grafana,1
+ArgoCD,Kubernetes,1
+ArgoCD,Kustomize,1
+ArgoCD,Linux,1
+ArgoCD,PostgreSQL,1
+ArgoCD,Prometheus,1
+ArgoCD,Terraform,1
+Astra Linux,Atlassian Confluence,1
+Astra Linux,Bash,1
+Astra Linux,Debian,1
+Astra Linux,DevOps,1
+Astra Linux,Docker-compose,1
+Astra Linux,Gitlab,1
+Astra Linux,MongoDB,1
+Astra Linux,Nexus,1
+Astra Linux,Nginx,1
+Astra Linux,OpenNebula,1
+Astra Linux,Proxmox,1
+Astra Linux,Python,1
+Astra Linux,RHEL,1
+Astra Linux,RabbitMQ,1
+Astra Linux,TCP/IP,1
+Astra Linux,Администрирование серверов Linux,1
+Astra Linux,Ред ОС,1
+AstraLinux,Cassandra,1
+AstraLinux,Debian,1
+AstraLinux,ElasticSearch,1
+AstraLinux,Kafka,1
+AstraLinux,Keycloak,1
+AstraLinux,Kubernetes,1
+AstraLinux,NiFi,1
+AstraLinux,PostgreSQL,1
+AstraLinux,Redis,1
+Atlassian Confluence,Camunda,1
+Atlassian Confluence,Debian,1
+Atlassian Confluence,Graphana,1
+Atlassian Confluence,HTTP,1
+Atlassian Confluence,HTTPS,1
+Atlassian Confluence,Java,1
+Atlassian Confluence,Jenkins,1
+Atlassian Confluence,Kafka,1
+Atlassian Confluence,MS SQL,1
+Atlassian Confluence,Nexus,1
+Atlassian Confluence,OKD,1
+Atlassian Confluence,Prometheus,1
+Atlassian Confluence,Python,1
+Atlassian Confluence,REST,1
+Atlassian Confluence,SOAP,1
+Atlassian Confluence,SQL,1
+Atlassian Confluence,TeamCity,1
+Atlassian Confluence,UML,1
+Atlassian Confluence,Ubuntu,1
+Atlassian Confluence,jira,1
+Atlassian Jira,CI/CD,1
+Atlassian Jira,Camunda,1
+Atlassian Jira,DevOps,1
+Atlassian Jira,Docker,1
+Atlassian Jira,Graphana,1
+Atlassian Jira,Java,1
+Atlassian Jira,Kafka,1
+Atlassian Jira,OKD,1
+Atlassian Jira,PostgreSQL,1
+Atlassian Jira,Prometheus,1
+Atlassian Jira,Python,1
+Atlassian Jira,SQL,1
+Atlassian Jira,TeamCity,1
+Atlassian Jira,Zabbix,1
+Atlassian Jira,Автоматизация,1
+Atlassian Jira,Администрирование серверов Linux,1
+Azure,Docker,1
+Azure,HAProxy,1
+Azure,Jenkins,1
+Azure,Kestrel,1
+Azure,Kubernetes,1
+Azure,Linux,1
+Azure,Nginx,1
+Azure,PowerShell,1
+Azure,Site reliability engineering,1
+Azure,Windows Server,1
+Azure,Яндекс Клауд,1
+BSIMM,DAST,1
+BSIMM,DevOps,1
+BSIMM,DevSecOps,1
+BSIMM,Gitlab,1
+BSIMM,OSA,1
+BSIMM,SAMM,1
+BSIMM,SAST,1
+BSIMM,SCA,1
+BSIMM,SSDLC,1
+BSIMM,appsec,1
+BSIMM,ci/cd security,1
+BSIMM,cloud security,1
+BSIMM,container security,1
+BSIMM,kubernetes/docker,1
+BackupPC,Barman,1
+BackupPC,Debian GNU/Linux,1
+BackupPC,Docker,1
+BackupPC,ElasticSearch,1
+BackupPC,GitLab,1
+BackupPC,Grafana,1
+BackupPC,Hadoop,1
+BackupPC,MongoDB,1
+BackupPC,Nginx,1
+BackupPC,PostgreSQL,1
+BackupPC,Prometheus,1
+BackupPC,Proxmox VE,1
+BackupPC,Redis,1
+BackupPC,Traefik,1
+BackupPC,Vault,1
+Bacula,Bareos,1
+Bacula,Ceph,1
+Bacula,Docker,1
+Bacula,Golang,1
+Bacula,Kubernetes,1
+Bacula,Puppet,1
+Bacula,Python,1
+Bareos,Ceph,1
+Bareos,Docker,1
+Bareos,Golang,1
+Bareos,Kubernetes,1
+Bareos,Puppet,1
+Bareos,Python,1
+Barman,Bash,1
+Barman,Debian GNU/Linux,1
+Barman,Diamond,1
+Barman,Docker,1
+Barman,ElasticSearch,1
+Barman,Etcd,1
+Barman,Filebeat,1
+Barman,Git,1
+Barman,GitLab,1
+Barman,GitLab CI,1
+Barman,Graphite,1
+Barman,HAProxy,1
+Barman,Hadoop,1
+Barman,Linux,1
+Barman,MongoDB,1
+Barman,Nginx,1
+Barman,PGBouncer,1
+Barman,Patroni,1
+Barman,Prometheus,1
+Barman,Proxmox VE,1
+Barman,Python,1
+Barman,Redis,1
+Barman,Sentry,1
+Barman,TeamCity,1
+Barman,Telegraf,1
+Barman,Traefik,1
+Barman,Vault,1
+Barman,keepalived,1
+Bash,Bitbucket,1
+Bash,C++,1
+Bash,Camunda,1
+Bash,Centos Stream,1
+Bash,Clickhouse,1
+Bash,Debian,1
+Bash,Etcd,1
+Bash,FreeBSD,1
+Bash,Gerrit,1
+Bash,GitLab,1
+Bash,Gitlab-CI,1
+Bash,Go,1
+Bash,Graphana,1
+Bash,HAProxy,1
+Bash,Harbor,1
+Bash,IaC,1
+Bash,Intellij IDEA,1
+Bash,Jira,1
+Bash,K8S,1
+Bash,K8s,1
+Bash,KVM,1
+Bash,Libvirtd,1
+Bash,Logstash,1
+Bash,MS SQL,1
+Bash,MSSQL,1
+Bash,Maven,1
+Bash,NATS,1
+Bash,Nexus,1
+Bash,Node.js,1
+Bash,OKD,1
+Bash,OWASP,1
+Bash,Open Source,1
+Bash,OpenShift,1
+Bash,PGBouncer,1
+Bash,Patroni,1
+Bash,Proxmox,1
+Bash,RabbitMQ,1
+Bash,RedHat,1
+Bash,SDN,1
+Bash,SDS,1
+Bash,Splunk Enterprise,1
+Bash,TPC-DS,1
+Bash,TPC-H,1
+Bash,Unix,1
+Bash,Windows,1
+Bash,cmake,1
+Bash,docker,1
+Bash,gitlab,1
+Bash,gtflow,1
+Bash,k8s,1
+Bash,keepalived,1
+Bash,kubernetes,1
+Bash,loki,1
+Bash,make,1
+Bash,opentelemetry,1
+Bash,prometheus,1
+Bash,Администрирование,1
+Bash,Информационная безопасность,1
+Bitbucket,CI/CD,1
+Bitbucket,Docker,1
+Bitbucket,Git,1
+Bitbucket,Gitlab,1
+Bitbucket,Grafana,1
+Bitbucket,Helm charts,1
+Bitbucket,Jenkins,1
+Bitbucket,Kubernetes,1
+Bitbucket,Linux,1
+Bitbucket,Nginx,1
+Bitbucket,Node.js,1
+Bitbucket,OpenShift,1
+Bitbucket,PostgreSQL,1
+Bitbucket,Prometeus,1
+Bitbucket,SQL,1
+Bitbucket,SSL\MTLS,1
+Bitbucket,TeamCity,1
+Bitbucket,Zabbix,1
+Bitbucket,kafka,1
+C#,Git,1
+C#,LINQ,1
+C#,MVC,1
+C#,NoSQL,1
+C#,SOLID,1
+C#,SQL,1
+C#,WPF,1
+C++,CMake,1
+C++,Python,1
+CI/CD,CMake,1
+CI/CD,Debian,1
+CI/CD,FreeBSD,1
+CI/CD,Gerrit,1
+CI/CD,GitLab,1
+CI/CD,Gitlab-CI,1
+CI/CD,Grafanagithub,1
+CI/CD,Groovy,1
+CI/CD,Helm charts,1
+CI/CD,Hyper-V,1
+CI/CD,Intellij IDEA,1
+CI/CD,Java,1
+CI/CD,JavaScript,1
+CI/CD,Jira,1
+CI/CD,K8S,1
+CI/CD,K8s,1
+CI/CD,KVM,1
+CI/CD,Libvirtd,1
+CI/CD,MS SQL,1
+CI/CD,MSSQL,1
+CI/CD,Maven,1
+CI/CD,MikroTik,1
+CI/CD,MinIO,1
+CI/CD,MongoDB,1
+CI/CD,NATS,1
+CI/CD,Node.js,1
+CI/CD,OpenStack,1
+CI/CD,PXE,1
+CI/CD,PostgresSQL,1
+CI/CD,Prometeus,1
+CI/CD,Proxmox,1
+CI/CD,RabbitMQ,1
+CI/CD,SRE,1
+CI/CD,SSL\MTLS,1
+CI/CD,TSLREST API,1
+CI/CD,VMware,1
+CI/CD,Websockets,1
+CI/CD,Windows,1
+CI/CD,Zipkin,1
+CI/CD,composer / npm,1
+CI/CD,docker,1
+CI/CD,gtflow,1
+CI/CD,visiology,1
+CI/CD,Автоматизация,1
+CI/CD,Грамотность,1
+CI/CD,Деловая коммуникация,1
+CI/CD,КриптоПро,1
+CI/CD,Ответственность,1
+CI/CD,Управление командой,1
+CI\CD,DevOps,1
+CI\CD,Docker,1
+CI\CD,Gitlab,1
+CI\CD,Kubernetes,1
+CI\CD,Linux,1
+CMake,FreeBSD,1
+CMake,Gerrit,1
+CMake,Intellij IDEA,1
+CMake,Jenkins,1
+CMake,KVM,1
+CMake,Libvirtd,1
+CMake,NATS,1
+CMake,Администрирование серверов Windows,1
+CSS,Fullstack,1
+CSS,HTML,1
+CSS,JavaScript,1
+CSS,Python,1
+Camunda,Docker,1
+Camunda,ELK Stack,1
+Camunda,Gitlab,1
+Camunda,Grafana / Zabbix,1
+Camunda,Graphana,1
+Camunda,Jenkins,1
+Camunda,Kafka,1
+Camunda,Kubernetes,1
+Camunda,Linux,1
+Camunda,OKD,1
+Camunda,PostgreSQL,1
+Camunda,Prometheus,1
+Camunda,SQL,1
+Camunda,TeamCity,1
+Cassandra,Debian,1
+Cassandra,ElasticSearch,1
+Cassandra,Kafka,1
+Cassandra,Keycloak,1
+Cassandra,Kubernetes,1
+Cassandra,NiFi,1
+Cassandra,PostgreSQL,1
+Cassandra,Redis,1
+CentOS,Debian,1
+CentOS,Grafana,1
+CentOS,Graylog,1
+CentOS,Prometheus,1
+CentOS,Sentry,1
+CentOS,VPN,1
+CentOS,Yandex Cloud,1
+Centos Stream,Clickhouse,1
+Centos Stream,DevOps,1
+Centos Stream,Open Source,1
+Centos Stream,PowerShell,1
+Centos Stream,Python,1
+Centos Stream,RedHat,1
+Centos Stream,Splunk Enterprise,1
+Centos Stream,TCP/IP,1
+Centos Stream,Unix,1
+Centos Stream,Администрирование серверов Linux,1
+Ceph,Docker,1
+Ceph,Golang,1
+Ceph,Kubernetes,1
+Ceph,Puppet,1
+Ceph,Python,1
+Circle CI,Cluster Autoscaler,1
+Circle CI,DevOps,1
+Circle CI,Docker,1
+Circle CI,Gitlab,1
+Circle CI,GitlabCI,1
+Circle CI,HPA,1
+Circle CI,Jenkins,1
+Circle CI,Kubernetes,1
+Circle CI,Nginx,1
+Circle CI,SQL,1
+Circle CI,Terraform,1
+Circle CI,Yandex Cloud,1
+Circle CI,Администрирование,1
+Circle CI,Базы данных,1
+Circle CI,Информационные технологии,1
+Circle CI,Работа с базами данных,1
+Circle CI,Разработка ПО,1
+Circle CI,СУБД,1
+Cl\CD,DevOps,1
+Cl\CD,Docker,1
+Cl\CD,Git,1
+Cl\CD,GitLab,1
+Cl\CD,Gitlab,1
+Cl\CD,Grafana,1
+Cl\CD,Loki,1
+Cl\CD,MS SQL,1
+Cl\CD,PostgreSQL,1
+Cl\CD,Python,1
+Cl\CD,SQL,1
+Cl\CD,Автоматизация процессов,1
+Cl\CD,Администрирование серверов Linux,1
+Cl\CD,Работа с большим объемом информации,1
+Clickhouse,DevOps,1
+Clickhouse,Docker,1
+Clickhouse,Elasticsearch,1
+Clickhouse,Open Source,1
+Clickhouse,PowerShell,1
+Clickhouse,Prometheus,1
+Clickhouse,Python,1
+Clickhouse,RedHat,1
+Clickhouse,Splunk Enterprise,1
+Clickhouse,TCP/IP,1
+Clickhouse,Unix,1
+Clickhouse,Администрирование серверов Linux,1
+Cluster Autoscaler,DevOps,1
+Cluster Autoscaler,Docker,1
+Cluster Autoscaler,Gitlab,1
+Cluster Autoscaler,GitlabCI,1
+Cluster Autoscaler,HPA,1
+Cluster Autoscaler,Jenkins,1
+Cluster Autoscaler,Kubernetes,1
+Cluster Autoscaler,Nginx,1
+Cluster Autoscaler,SQL,1
+Cluster Autoscaler,Terraform,1
+Cluster Autoscaler,Yandex Cloud,1
+Cluster Autoscaler,Администрирование,1
+Cluster Autoscaler,Базы данных,1
+Cluster Autoscaler,Информационные технологии,1
+Cluster Autoscaler,Работа с базами данных,1
+Cluster Autoscaler,Разработка ПО,1
+Cluster Autoscaler,СУБД,1
+Computer troubleshooting,Docker,1
+Computer troubleshooting,Jenkins,1
+Computer troubleshooting,Linux,1
+Consul,DevOps,1
+Consul,Docker,1
+Consul,ELK,1
+Consul,Grafana,1
+Consul,Linux,1
+Consul,PostgreSQL,1
+Consul,Vault,1
+DAST,DevOps,1
+DAST,DevSecOps,1
+DAST,Gitlab,1
+DAST,OSA,1
+DAST,SAMM,1
+DAST,SAST,1
+DAST,SCA,1
+DAST,SSDLC,1
+DAST,appsec,1
+DAST,ci/cd security,1
+DAST,cloud security,1
+DAST,container security,1
+DAST,kubernetes/docker,1
+Debian,Docker,1
+Debian,ElasticSearch,1
+Debian,Gitlab,1
+Debian,Graylog,1
+Debian,Hyper-V,1
+Debian,Jenkins,1
+Debian,Kafka,1
+Debian,Keycloak,1
+Debian,MikroTik,1
+Debian,Nexus,1
+Debian,NiFi,1
+Debian,Prometheus,1
+Debian,Redis,1
+Debian,Sentry,1
+Debian,VPN,1
+Debian,Yandex Cloud,1
+Debian,Zabbix,1
+Debian,Администрирование серверов Linux,1
+Debian,Грамотность,1
+Debian GNU/Linux,Docker,1
+Debian GNU/Linux,ElasticSearch,1
+Debian GNU/Linux,GitLab,1
+Debian GNU/Linux,Grafana,1
+Debian GNU/Linux,Hadoop,1
+Debian GNU/Linux,MongoDB,1
+Debian GNU/Linux,Nginx,1
+Debian GNU/Linux,PostgreSQL,1
+Debian GNU/Linux,Prometheus,1
+Debian GNU/Linux,Proxmox VE,1
+Debian GNU/Linux,Redis,1
+Debian GNU/Linux,Traefik,1
+Debian GNU/Linux,Vault,1
+DevOps,DevSecOps,1
+DevOps,Doker,1
+DevOps,Gitlab CI,1
+DevOps,Gitlab-CI,1
+DevOps,GitlabCI,1
+DevOps,Go,1
+DevOps,Greenplum,1
+DevOps,HPA,1
+DevOps,Hadoop,1
+DevOps,IaC,1
+DevOps,Java,1
+DevOps,K8s,1
+DevOps,Linux Ubuntu,1
+DevOps,Maven,1
+DevOps,Node.js,1
+DevOps,OSA,1
+DevOps,OWASP,1
+DevOps,Open Source,1
+DevOps,Proxmox,1
+DevOps,RHEL,1
+DevOps,RedHat,1
+DevOps,RedOS,1
+DevOps,SAMM,1
+DevOps,SAST,1
+DevOps,SCA,1
+DevOps,SRE,1
+DevOps,SSDLC,1
+DevOps,Spark,1
+DevOps,Splunk Enterprise,1
+DevOps,TeamCity,1
+DevOps,VMware,1
+DevOps,Vault,1
+DevOps,Windows 7,1
+DevOps,Yandex Cloud,1
+DevOps,Youtrack,1
+DevOps,apache,1
+DevOps,appsec,1
+DevOps,ci/cd security,1
+DevOps,cloud security,1
+DevOps,container security,1
+DevOps,gitlab,1
+DevOps,kibana,1
+DevOps,kubernetes/docker,1
+DevOps,visiology,1
+DevOps,Автоматизация,1
+DevOps,Автоматизация процессов,1
+DevOps,Автоматизация технологических процессов,1
+DevOps,Администрирование серверов Windows,1
+DevOps,Английский язык,1
+DevOps,Деловая коммуникация,1
+DevOps,Деловое общение,1
+DevOps,Информационная безопасность,1
+DevOps,Информационные технологии,1
+DevOps,Настройка серверов,1
+DevOps,Ответственность,1
+DevOps,Работа с базами данных,1
+DevOps,Работа с большим объемом информации,1
+DevOps,Разработка ПО,1
+DevOps,СУБД,1
+DevOps,Управление командой,1
+DevOps,Управление проектами,1
+DevSecOps,Gitlab,1
+DevSecOps,OSA,1
+DevSecOps,SAMM,1
+DevSecOps,SAST,1
+DevSecOps,SCA,1
+DevSecOps,SSDLC,1
+DevSecOps,appsec,1
+DevSecOps,ci/cd security,1
+DevSecOps,cloud security,1
+DevSecOps,container security,1
+DevSecOps,kubernetes/docker,1
+Diamond,Etcd,1
+Diamond,HAProxy,1
+Diamond,PGBouncer,1
+Diamond,Patroni,1
+Diamond,PostgreSQL,1
+Diamond,keepalived,1
+Docker,Docker Swarm,1
+Docker,Docker swarm,1
+Docker,ElasticSearch,1
+Docker,GO,1
+Docker,GitLab CI/CD,1
+Docker,Gitlab-CI,1
+Docker,GitlabCI,1
+Docker,Grafanagithub,1
+Docker,Graphana,1
+Docker,HAProxy,1
+Docker,HPA,1
+Docker,Hadoop,1
+Docker,Helm,1
+Docker,IaC,1
+Docker,Kestrel,1
+Docker,Linux Ubuntu,1
+Docker,Loki,1
+Docker,MSSQL,1
+Docker,MinIO,1
+Docker,Nexus,1
+Docker,Nginx HTTP Server,1
+Docker,NoSQL,1
+Docker,ODBS,1
+Docker,OKD,1
+Docker,ORACLE,1
+Docker,OpenNebula,1
+Docker,Proxmox VE,1
+Docker,REST,1
+Docker,REST API,1
+Docker,RESTful,1
+Docker,RedOS,1
+Docker,SDN,1
+Docker,SDS,1
+Docker,SIP,1
+Docker,Site reliability engineering,1
+Docker,TPC-DS,1
+Docker,TPC-H,1
+Docker,TSLREST API,1
+Docker,Traefik,1
+Docker,Unix,1
+Docker,VMware,1
+Docker,Windows 7,1
+Docker,Windows Server,1
+Docker,Youtrack,1
+Docker,Zipkin,1
+Docker,cmake,1
+Docker,composer / npm,1
+Docker,docker compose,1
+Docker,kafka,1
+Docker,kibana,1
+Docker,make,1
+Docker,Автоматизация процессов,1
+Docker,Виртуализация,1
+Docker,Деловая коммуникация,1
+Docker,Информационные технологии,1
+Docker,Мониторинг,1
+Docker,Работа с базами данных,1
+Docker,Работа с большим объемом информации,1
+Docker,Разработка ПО,1
+Docker,Ред ОС,1
+Docker,Решение проблем,1
+Docker,Сетевые технологии,1
+Docker,Управление командой,1
+Docker Swarm,GitLab CI,1
+Docker swarm,Docker-compose,1
+Docker swarm,Linux,1
+Docker swarm,Nginx HTTP Server,1
+Docker swarm,ODBS,1
+Docker swarm,PostgreSQL,1
+Docker swarm,Python,1
+Docker swarm,REST,1
+Docker swarm,REST API,1
+Docker-compose,Git,1
+Docker-compose,Jenkins,1
+Docker-compose,Kubernetes,1
+Docker-compose,MongoDB,1
+Docker-compose,Nginx HTTP Server,1
+Docker-compose,ODBS,1
+Docker-compose,ORACLE,1
+Docker-compose,OpenNebula,1
+Docker-compose,Proxmox,1
+Docker-compose,REST,1
+Docker-compose,REST API,1
+Docker-compose,RabbitMQ,1
+Docker-compose,SQL,1
+Docker-compose,Высшее образование,1
+Docker-compose,Ред ОС,1
+Docker-compose,СУБД,1
+Doker,Greenplum,1
+Doker,Hadoop,1
+Doker,Kafka,1
+Doker,Kubernetes,1
+Doker,Linux,1
+Doker,PostgreSQL,1
+Doker,Spark,1
+Doker,Terraform,1
+Doker,VMware,1
+ELK,GitLab,1
+ELK,Gitlab-CI,1
+ELK,Harbor,1
+ELK,Helm,1
+ELK,Kustomize,1
+ELK,MinIO,1
+ELK,ORACLE,1
+ELK,OpenShift,1
+ELK,Vault,1
+ELK,Zipkin,1
+ELK Stack,Grafana / Zabbix,1
+ELK Stack,Java,1
+ELK Stack,Linux Server,1
+ELK Stack,ORACLE,1
+ELK Stack,PostgreSQL,1
+ELK Stack,SQL,1
+ELK Stack,КриптоПро CSP,1
+ElasticSearch,GitLab,1
+ElasticSearch,Grafana,1
+ElasticSearch,Hadoop,1
+ElasticSearch,Kafka,1
+ElasticSearch,Keycloak,1
+ElasticSearch,Kubernetes,1
+ElasticSearch,MongoDB,1
+ElasticSearch,Nginx,1
+ElasticSearch,NiFi,1
+ElasticSearch,Prometheus,1
+ElasticSearch,Proxmox VE,1
+ElasticSearch,Traefik,1
+ElasticSearch,Vault,1
+Elasticsearch,Gitlab,1
+Elasticsearch,Golang,1
+Elasticsearch,Helm,1
+Elasticsearch,Kafka,1
+Elasticsearch,Logstash,1
+Elasticsearch,Maven,1
+Elasticsearch,RabbitMQ,1
+Elasticsearch,SQL,1
+Elasticsearch,Yandex Cloud,1
+Elasticsearch,Администрирование серверов Linux,1
+Elasticsearch,Английский язык,1
+Etcd,Filebeat,1
+Etcd,Git,1
+Etcd,GitLab CI,1
+Etcd,Grafana,1
+Etcd,Graphite,1
+Etcd,HAProxy,1
+Etcd,Linux,1
+Etcd,PGBouncer,1
+Etcd,Patroni,1
+Etcd,PostgreSQL,1
+Etcd,Python,1
+Etcd,Sentry,1
+Etcd,TeamCity,1
+Etcd,Telegraf,1
+Etcd,keepalived,1
+Filebeat,HAProxy,1
+Filebeat,PGBouncer,1
+Filebeat,Patroni,1
+Filebeat,PostgreSQL,1
+Filebeat,keepalived,1
+FreeBSD,Gerrit,1
+FreeBSD,Intellij IDEA,1
+FreeBSD,Jenkins,1
+FreeBSD,KVM,1
+FreeBSD,Libvirtd,1
+FreeBSD,Linux,1
+FreeBSD,NATS,1
+FreeBSD,Администрирование серверов Windows,1
+Fullstack,HTML,1
+Fullstack,JavaScript,1
+Fullstack,Python,1
+GO,GitLab CI/CD,1
+GO,Grafana,1
+GO,IaC,1
+GO,Jenkins,1
+GO,Kubernetes,1
+GO,NoSQL,1
+GO,Prometheus,1
+GO,Puppet,1
+GO,Python,1
+GO,RESTful,1
+GO,Terraform,1
+Gerrit,Intellij IDEA,1
+Gerrit,Jenkins,1
+Gerrit,KVM,1
+Gerrit,Libvirtd,1
+Gerrit,Linux,1
+Gerrit,NATS,1
+Gerrit,Администрирование серверов Windows,1
+Git,GitLab,1
+Git,Gitlab CI,1
+Git,HAProxy,1
+Git,HTTP,1
+Git,Java,1
+Git,K8S,1
+Git,Kustomize,1
+Git,LINQ,1
+Git,Loki,1
+Git,MVC,1
+Git,Maven,1
+Git,NoSQL,1
+Git,ORACLE,1
+Git,OpenStack,1
+Git,PGBouncer,1
+Git,Patroni,1
+Git,Perl,1
+Git,REST API,1
+Git,Redmine,1
+Git,SDN,1
+Git,SDS,1
+Git,SOLID,1
+Git,Shell Scripting,1
+Git,TPC-DS,1
+Git,TPC-H,1
+Git,Ubuntu,1
+Git,Unit Testing,1
+Git,VMware,1
+Git,WPF,1
+Git,Yandex Cloud,1
+Git,gtflow,1
+Git,kafka,1
+Git,keepalived,1
+Git,Автоматизация,1
+Git,Автоматизация процессов,1
+Git,Высшее образование,1
+Git,Работа с большим объемом информации,1
+GitLab,Gitlab,1
+GitLab,Hadoop,1
+GitLab,Loki,1
+GitLab,MS SQL,1
+GitLab,MongoDB,1
+GitLab,Nginx,1
+GitLab,Proxmox VE,1
+GitLab,Python,1
+GitLab,Redis,1
+GitLab,SQL,1
+GitLab,Shell Scripting,1
+GitLab,Traefik,1
+GitLab,Vault,1
+GitLab,Zabbix,1
+GitLab,Автоматизация процессов,1
+GitLab,Администрирование серверов Linux,1
+GitLab,Работа с большим объемом информации,1
+GitLab,СУБД,1
+GitLab CI,HAProxy,1
+GitLab CI,OpenShift,1
+GitLab CI,OpenStack,1
+GitLab CI,PGBouncer,1
+GitLab CI,Patroni,1
+GitLab CI,Prometheus,1
+GitLab CI,Terraform,1
+GitLab CI,Zabbix,1
+GitLab CI,keepalived,1
+GitLab CI/CD,Grafana,1
+GitLab CI/CD,IaC,1
+GitLab CI/CD,Jenkins,1
+GitLab CI/CD,Kubernetes,1
+GitLab CI/CD,NoSQL,1
+GitLab CI/CD,Prometheus,1
+GitLab CI/CD,Puppet,1
+GitLab CI/CD,Python,1
+GitLab CI/CD,RESTful,1
+GitLab CI/CD,Terraform,1
+Gitlab,Gitlab-CI,1
+Gitlab,GitlabCI,1
+Gitlab,Golang,1
+Gitlab,Graphana,1
+Gitlab,Groovy,1
+Gitlab,HPA,1
+Gitlab,HTTP,1
+Gitlab,Java,1
+Gitlab,Jira,1
+Gitlab,K8s,1
+Gitlab,Linux Ubuntu,1
+Gitlab,MSSQL,1
+Gitlab,Nexus,1
+Gitlab,Node.js,1
+Gitlab,OKD,1
+Gitlab,OSA,1
+Gitlab,PowerShell,1
+Gitlab,Proxmox,1
+Gitlab,REST API,1
+Gitlab,RedOS,1
+Gitlab,Redmine,1
+Gitlab,SAMM,1
+Gitlab,SAST,1
+Gitlab,SCA,1
+Gitlab,SSDLC,1
+Gitlab,Ubuntu,1
+Gitlab,Unit Testing,1
+Gitlab,VMware,1
+Gitlab,Windows,1
+Gitlab,Yandex Cloud,1
+Gitlab,Youtrack,1
+Gitlab,apache,1
+Gitlab,appsec,1
+Gitlab,ci/cd security,1
+Gitlab,cloud security,1
+Gitlab,container security,1
+Gitlab,kafka,1
+Gitlab,kibana,1
+Gitlab,kubernetes/docker,1
+Gitlab,loki,1
+Gitlab,opentelemetry,1
+Gitlab,Автоматизация,1
+Gitlab,Автоматизация процессов,1
+Gitlab,Администрирование,1
+Gitlab,Вовлеченность в проекты,1
+Gitlab,Деловое общение,1
+Gitlab,Информационные технологии,1
+Gitlab,Работа в команде,1
+Gitlab,Работа с базами данных,1
+Gitlab,Работа с большим объемом информации,1
+Gitlab,Разработка ПО,1
+Gitlab,"Способность анализировать проблемы, эффективно искать пути их решения",1
+Gitlab,Умение работать в условиях многозадачности,1
+Gitlab CI,Java,1
+Gitlab CI,Jenkins,1
+Gitlab CI,Kafka,1
+Gitlab CI,Linux,1
+Gitlab CI,PostgreSQL,1
+Gitlab CI,Prometheus,1
+Gitlab CI,SQL,1
+Gitlab CI,Zabbix,1
+Gitlab CI,k8s,1
+Gitlab-CI,Grafana,1
+Gitlab-CI,Helm,1
+Gitlab-CI,Kafka,1
+Gitlab-CI,Kubernetes,1
+Gitlab-CI,Linux,1
+Gitlab-CI,Prometheus,1
+Gitlab-CI,Python,1
+Gitlab-CI,RabbitMQ,1
+Gitlab-CI,Zabbix,1
+GitlabCI,HPA,1
+GitlabCI,Jenkins,1
+GitlabCI,Kubernetes,1
+GitlabCI,Nginx,1
+GitlabCI,SQL,1
+GitlabCI,Terraform,1
+GitlabCI,Yandex Cloud,1
+GitlabCI,Администрирование,1
+GitlabCI,Базы данных,1
+GitlabCI,Информационные технологии,1
+GitlabCI,Работа с базами данных,1
+GitlabCI,Разработка ПО,1
+GitlabCI,СУБД,1
+Go,Golang,1
+Go,Java,1
+Go,Kubernetes,1
+Go,MS SQL,1
+Go,Node.js,1
+Go,OpenStack,1
+Go,PostgreSQL,1
+Go,SDN,1
+Go,SDS,1
+Go,TPC-DS,1
+Go,TPC-H,1
+Go,Terraform,1
+Go,VMware,1
+Go,Yandex Cloud,1
+Go,Zabbix,1
+Go,СУБД,1
+Golang,Grafana,1
+Golang,HTTP,1
+Golang,Java,1
+Golang,Node.js,1
+Golang,PostgreSQL,1
+Golang,Prometheus,1
+Golang,Puppet,1
+Golang,REST API,1
+Golang,SQL,1
+Golang,Terraform,1
+Golang,Unit Testing,1
+Golang,Zabbix,1
+Golang,Администрирование серверов Linux,1
+Golang,Английский язык,1
+Grafana,Graylog,1
+Grafana,HAProxy,1
+Grafana,Hadoop,1
+Grafana,Helm charts,1
+Grafana,Hyper-V,1
+Grafana,IaC,1
+Grafana,Jira,1
+Grafana,K8s,1
+Grafana,Kustomize,1
+Grafana,Logstash,1
+Grafana,MSSQL,1
+Grafana,Maven,1
+Grafana,MikroTik,1
+Grafana,MinIO,1
+Grafana,NoSQL,1
+Grafana,ORACLE,1
+Grafana,OpenShift,1
+Grafana,PGBouncer,1
+Grafana,Patroni,1
+Grafana,Prometeus,1
+Grafana,Proxmox VE,1
+Grafana,Puppet,1
+Grafana,RESTful,1
+Grafana,SIP,1
+Grafana,SSL\MTLS,1
+Grafana,Scripting,1
+Grafana,Shell Scripting,1
+Grafana,Traefik,1
+Grafana,VMware,1
+Grafana,VPN,1
+Grafana,Windows,1
+Grafana,Zipkin,1
+Grafana,apache,1
+Grafana,docker compose,1
+Grafana,keepalived,1
+Grafana,loki,1
+Grafana,opentelemetry,1
+Grafana,Автоматизация процессов,1
+Grafana,Английский язык,1
+Grafana,Виртуализация,1
+Grafana,Грамотность,1
+Grafana,Деловое общение,1
+Grafana,Настройка VPS/VDS серверов,1
+Grafana,Продвинутый пользователь ПК,1
+Grafana,Работа с большим объемом информации,1
+Grafana,Сетевые технологии,1
+Grafana / Zabbix,Java,1
+Grafana / Zabbix,SQL,1
+Grafanagithub,Jenkins,1
+Grafanagithub,Kubernetes,1
+Grafanagithub,MS SQL,1
+Grafanagithub,Nginx,1
+Grafanagithub,PostgreSQL,1
+Grafanagithub,TCP/IP,1
+Grafanagithub,TSLREST API,1
+Grafanagithub,Zabbix,1
+Grafanagithub,composer / npm,1
+Graphana,Java,1
+Graphana,Jenkins,1
+Graphana,Kafka,1
+Graphana,Kubernetes,1
+Graphana,Linux,1
+Graphana,OKD,1
+Graphana,PostgreSQL,1
+Graphana,Prometheus,1
+Graphana,TeamCity,1
+Graphite,HAProxy,1
+Graphite,PGBouncer,1
+Graphite,Patroni,1
+Graphite,PostgreSQL,1
+Graphite,keepalived,1
+Graylog,Linux,1
+Graylog,Prometheus,1
+Graylog,Sentry,1
+Graylog,Ubuntu,1
+Graylog,VPN,1
+Graylog,Yandex Cloud,1
+Greenplum,Hadoop,1
+Greenplum,Kafka,1
+Greenplum,Kubernetes,1
+Greenplum,Linux,1
+Greenplum,PostgreSQL,1
+Greenplum,Spark,1
+Greenplum,Terraform,1
+Greenplum,VMware,1
+Groovy,PXE,1
+Groovy,Администрирование серверов Linux,1
+Groovy,Ответственность,1
+HAProxy,Jenkins,1
+HAProxy,Kestrel,1
+HAProxy,Kubernetes,1
+HAProxy,Nginx,1
+HAProxy,PGBouncer,1
+HAProxy,Patroni,1
+HAProxy,PostgreSQL,1
+HAProxy,PowerShell,1
+HAProxy,Sentry,1
+HAProxy,Site reliability engineering,1
+HAProxy,TeamCity,1
+HAProxy,Telegraf,1
+HAProxy,Windows Server,1
+HAProxy,keepalived,1
+HPA,Jenkins,1
+HPA,Kubernetes,1
+HPA,Nginx,1
+HPA,SQL,1
+HPA,Terraform,1
+HPA,Yandex Cloud,1
+HPA,Администрирование,1
+HPA,Базы данных,1
+HPA,Информационные технологии,1
+HPA,Работа с базами данных,1
+HPA,Разработка ПО,1
+HPA,СУБД,1
+HTML,JavaScript,1
+HTML,Python,1
+HTTP,HTTPS,1
+HTTP,Kubernetes,1
+HTTP,MS SQL,1
+HTTP,REST,1
+HTTP,REST API,1
+HTTP,SOAP,1
+HTTP,UML,1
+HTTP,Unit Testing,1
+HTTP,jira,1
+HTTPS,MS SQL,1
+HTTPS,REST,1
+HTTPS,SOAP,1
+HTTPS,UML,1
+HTTPS,jira,1
+Hadoop,Kafka,1
+Hadoop,Kubernetes,1
+Hadoop,Linux,1
+Hadoop,MongoDB,1
+Hadoop,Nginx,1
+Hadoop,Prometheus,1
+Hadoop,Proxmox VE,1
+Hadoop,Redis,1
+Hadoop,Spark,1
+Hadoop,Terraform,1
+Hadoop,Traefik,1
+Hadoop,VMware,1
+Hadoop,Vault,1
+Harbor,Kibana,1
+Harbor,Kubernetes,1
+Harbor,Linux,1
+Harbor,OpenShift,1
+Harbor,Prometheus,1
+Harbor,Python,1
+Harbor,Zabbix,1
+Helm,Kafka,1
+Helm,Kibana,1
+Helm,Kubernetes,1
+Helm,Logstash,1
+Helm,RabbitMQ,1
+Helm,SRE,1
+Helm,Yandex Cloud,1
+Helm,Zabbix,1
+Helm,loki,1
+Helm,opentelemetry,1
+Helm charts,Jenkins,1
+Helm charts,Kubernetes,1
+Helm charts,OpenShift,1
+Helm charts,Prometeus,1
+Helm charts,SQL,1
+Helm charts,SSL\MTLS,1
+Hyper-V,Jenkins,1
+Hyper-V,Linux,1
+Hyper-V,MikroTik,1
+Hyper-V,PostgreSQL,1
+Hyper-V,Python,1
+Hyper-V,Zabbix,1
+Hyper-V,Грамотность,1
+IAR Embeded Workbench,Linux,1
+IAR Embeded Workbench,"ST, Atmel",1
+IAR Embeded Workbench,TCP-IP/Modbus TCP/Modbus RTU,1
+IIS,Linux,1
+IIS,Nginx,1
+IIS,Windows Server,1
+IIS,Техническая поддержка,1
+IaC,NoSQL,1
+IaC,Prometheus,1
+IaC,Puppet,1
+IaC,RESTful,1
+Intellij IDEA,Jenkins,1
+Intellij IDEA,KVM,1
+Intellij IDEA,Libvirtd,1
+Intellij IDEA,Linux,1
+Intellij IDEA,NATS,1
+Intellij IDEA,Администрирование серверов Windows,1
+Java,Jenkins,1
+Java,Kafka,1
+Java,Node.js,1
+Java,OKD,1
+Java,PostgreSQL,1
+Java,SQL,1
+Java,TeamCity,1
+JavaScript,Nginx,1
+JavaScript,PostgreSQL,1
+JavaScript,Websockets,1
+Jenkins,KVM,1
+Jenkins,Kestrel,1
+Jenkins,Libvirtd,1
+Jenkins,MikroTik,1
+Jenkins,NATS,1
+Jenkins,NoSQL,1
+Jenkins,OKD,1
+Jenkins,OpenShift,1
+Jenkins,PXE,1
+Jenkins,Prometeus,1
+Jenkins,Puppet,1
+Jenkins,RESTful,1
+Jenkins,SSL\MTLS,1
+Jenkins,Shell Scripting,1
+Jenkins,Site reliability engineering,1
+Jenkins,TSLREST API,1
+Jenkins,TeamCity,1
+Jenkins,Windows Server,1
+Jenkins,Yandex Cloud,1
+Jenkins,composer / npm,1
+Jenkins,k8s,1
+Jenkins,Автоматизация,1
+Jenkins,Администрирование,1
+Jenkins,Администрирование серверов Windows,1
+Jenkins,Высшее образование,1
+Jenkins,Грамотность,1
+Jenkins,Деловая коммуникация,1
+Jenkins,Информационные технологии,1
+Jenkins,Ответственность,1
+Jenkins,Работа с базами данных,1
+Jenkins,Разработка ПО,1
+Jenkins,Управление командой,1
+Jira,Linux,1
+Jira,PowerShell,1
+Jira,Prometheus,1
+Jira,Proxmox,1
+Jira,Python,1
+Jira,VMware,1
+Jira,Windows,1
+K8S,Linux,1
+K8S,docker,1
+K8S,gtflow,1
+K8s,Python,1
+K8s,SRE,1
+K8s,loki,1
+K8s,opentelemetry,1
+KVM,Libvirtd,1
+KVM,Linux,1
+KVM,NATS,1
+KVM,Администрирование серверов Windows,1
+Kafka,Keycloak,1
+Kafka,Linux Ubuntu,1
+Kafka,Maven,1
+Kafka,MinIO,1
+Kafka,NiFi,1
+Kafka,OKD,1
+Kafka,ORACLE,1
+Kafka,RedOS,1
+Kafka,Spark,1
+Kafka,TeamCity,1
+Kafka,VMware,1
+Kafka,Youtrack,1
+Kafka,Zipkin,1
+Kafka,k8s,1
+Kestrel,Kubernetes,1
+Kestrel,Linux,1
+Kestrel,Nginx,1
+Kestrel,PowerShell,1
+Kestrel,Python,1
+Kestrel,Site reliability engineering,1
+Kestrel,Windows Server,1
+Keycloak,Kubernetes,1
+Keycloak,NiFi,1
+Keycloak,PostgreSQL,1
+Keycloak,Redis,1
+Kibana,Logstash,1
+Kibana,OpenShift,1
+Kibana,Terraform,1
+Kibana,Yandex Cloud,1
+Kubernetes,Kustomize,1
+Kubernetes,MSSQL,1
+Kubernetes,Maven,1
+Kubernetes,MinIO,1
+Kubernetes,Nexus,1
+Kubernetes,NiFi,1
+Kubernetes,NoSQL,1
+Kubernetes,OKD,1
+Kubernetes,ORACLE,1
+Kubernetes,OpenNebula,1
+Kubernetes,Prometeus,1
+Kubernetes,REST API,1
+Kubernetes,RESTful,1
+Kubernetes,SSL\MTLS,1
+Kubernetes,Shell Scripting,1
+Kubernetes,Site reliability engineering,1
+Kubernetes,Spark,1
+Kubernetes,TSLREST API,1
+Kubernetes,Unit Testing,1
+Kubernetes,VMware,1
+Kubernetes,Windows Server,1
+Kubernetes,Yandex Cloud,1
+Kubernetes,Zipkin,1
+Kubernetes,ansible,1
+Kubernetes,awx,1
+Kubernetes,composer / npm,1
+Kubernetes,elk,1
+Kubernetes,k8s,1
+Kubernetes,kafka,1
+Kubernetes,kibana,1
+Kubernetes,Автоматизация,1
+Kubernetes,Администрирование,1
+Kubernetes,Английский язык,1
+Kubernetes,Вовлеченность в проекты,1
+Kubernetes,Деловая коммуникация,1
+Kubernetes,Информационные технологии,1
+Kubernetes,Работа в команде,1
+Kubernetes,Работа с базами данных,1
+Kubernetes,Разработка ПО,1
+Kubernetes,Ред ОС,1
+Kubernetes,"Способность анализировать проблемы, эффективно искать пути их решения",1
+Kubernetes,Умение работать в условиях многозадачности,1
+Kubernetes,Управление командой,1
+Kustomize,Linux,1
+Kustomize,PostgreSQL,1
+Kustomize,Prometheus,1
+Kustomize,Terraform,1
+LINQ,MVC,1
+LINQ,NoSQL,1
+LINQ,SOLID,1
+LINQ,SQL,1
+LINQ,WPF,1
+Libvirtd,Linux,1
+Libvirtd,NATS,1
+Libvirtd,Администрирование серверов Windows,1
+Linux,MSSQL,1
+Linux,Maven,1
+Linux,MikroTik,1
+Linux,NATS,1
+Linux,Nexus,1
+Linux,Nginx HTTP Server,1
+Linux,ODBS,1
+Linux,OKD,1
+Linux,OWASP,1
+Linux,OpenNebula,1
+Linux,PGBouncer,1
+Linux,Patroni,1
+Linux,PostgresSQL,1
+Linux,REST,1
+Linux,REST API,1
+Linux,RHEL,1
+Linux,SDN,1
+Linux,SDS,1
+Linux,SIP,1
+Linux,SRE,1
+Linux,"ST, Atmel",1
+Linux,Site reliability engineering,1
+Linux,Spark,1
+Linux,TCP-IP/Modbus TCP/Modbus RTU,1
+Linux,TPC-DS,1
+Linux,TPC-H,1
+Linux,Unix,1
+Linux,VPN,1
+Linux,Vault,1
+Linux,Windows,1
+Linux,Windows 7,1
+Linux,ansible,1
+Linux,apache,1
+Linux,awx,1
+Linux,cmake,1
+Linux,docker compose,1
+Linux,elk,1
+Linux,gitlab,1
+Linux,gtflow,1
+Linux,keepalived,1
+Linux,kibana,1
+Linux,loki,1
+Linux,make,1
+Linux,opentelemetry,1
+Linux,visiology,1
+Linux,Автоматизация,1
+Linux,Виртуализация,1
+Linux,Вовлеченность в проекты,1
+Linux,Высшее образование,1
+Linux,Грамотность,1
+Linux,Деловая коммуникация,1
+Linux,Деловое общение,1
+Linux,Информационная безопасность,1
+Linux,КриптоПро,1
+Linux,Мониторинг,1
+Linux,Настройка серверов,1
+Linux,Работа в команде,1
+Linux,Ред ОС,1
+Linux,Решение проблем,1
+Linux,Сетевые технологии,1
+Linux,"Способность анализировать проблемы, эффективно искать пути их решения",1
+Linux,Техническая поддержка,1
+Linux,Умение работать в условиях многозадачности,1
+Linux,Управление командой,1
+Linux Server,ORACLE,1
+Linux Server,PostgreSQL,1
+Linux Server,КриптоПро CSP,1
+Linux Ubuntu,Nginx,1
+Linux Ubuntu,PostgreSQL,1
+Linux Ubuntu,RedOS,1
+Linux Ubuntu,Redis,1
+Linux Ubuntu,Youtrack,1
+Linux Ubuntu,Администрирование серверов Linux,1
+Logstash,Prometheus,1
+Logstash,Python,1
+Logstash,Yandex Cloud,1
+Loki,MS SQL,1
+Loki,Nginx,1
+Loki,PostgreSQL,1
+Loki,SQL,1
+Loki,apache,1
+Loki,Автоматизация процессов,1
+Loki,Деловое общение,1
+Loki,Работа с большим объемом информации,1
+MS SQL,Nginx,1
+MS SQL,OpenStack,1
+MS SQL,REST,1
+MS SQL,SDN,1
+MS SQL,SDS,1
+MS SQL,SOAP,1
+MS SQL,TPC-DS,1
+MS SQL,TPC-H,1
+MS SQL,TSLREST API,1
+MS SQL,UML,1
+MS SQL,VMware,1
+MS SQL,Yandex Cloud,1
+MS SQL,composer / npm,1
+MS SQL,jira,1
+MS SQL,Автоматизация процессов,1
+MS SQL,Автоматизация технологических процессов,1
+MS SQL,Работа с большим объемом информации,1
+MS SQL,Управление проектами,1
+MSSQL,Python,1
+MSSQL,Terraform,1
+MSSQL,Zabbix,1
+MSSQL,Администрирование серверов Linux,1
+MSSQL,СУБД,1
+MVC,NoSQL,1
+MVC,SOLID,1
+MVC,SQL,1
+MVC,WPF,1
+Maven,Nginx,1
+Maven,PostgreSQL,1
+Maven,Prometheus,1
+MikroTik,PostgreSQL,1
+MikroTik,Python,1
+MikroTik,Zabbix,1
+MikroTik,Грамотность,1
+MinIO,MongoDB,1
+MinIO,ORACLE,1
+MinIO,PostgreSQL,1
+MinIO,Prometheus,1
+MinIO,SQL,1
+MinIO,Zabbix,1
+MinIO,Zipkin,1
+MinIO,Администрирование серверов Linux,1
+MongoDB,Nginx,1
+MongoDB,ORACLE,1
+MongoDB,OpenNebula,1
+MongoDB,Proxmox,1
+MongoDB,Proxmox VE,1
+MongoDB,Python,1
+MongoDB,Redis,1
+MongoDB,Traefik,1
+MongoDB,Vault,1
+MongoDB,Zabbix,1
+MongoDB,Zipkin,1
+MongoDB,Администрирование серверов Linux,1
+MongoDB,Ред ОС,1
+MySQL,Perl,1
+MySQL,Вовлеченность в проекты,1
+MySQL,Работа в команде,1
+MySQL,"Способность анализировать проблемы, эффективно искать пути их решения",1
+MySQL,Умение работать в условиях многозадачности,1
+NATS,Администрирование серверов Windows,1
+Nexus,PostgreSQL,1
+Nexus,Python,1
+Nexus,Ubuntu,1
+Nexus,Администрирование серверов Linux,1
+Nginx,Perl,1
+Nginx,Proxmox VE,1
+Nginx,RHEL,1
+Nginx,RabbitMQ,1
+Nginx,RedOS,1
+Nginx,Redmine,1
+Nginx,SigNoz,1
+Nginx,Site reliability engineering,1
+Nginx,TSLREST API,1
+Nginx,Traefik,1
+Nginx,Vault,1
+Nginx,Websockets,1
+Nginx,Youtrack,1
+Nginx,ansible,1
+Nginx,apache,1
+Nginx,composer / npm,1
+Nginx,elk,1
+Nginx,k8s,1
+Nginx,kafka,1
+Nginx,Администрирование,1
+Nginx,Базы данных,1
+Nginx,Вовлеченность в проекты,1
+Nginx,Деловое общение,1
+Nginx,Информационные технологии,1
+Nginx,Мониторинг,1
+Nginx,Работа в команде,1
+Nginx,Работа с базами данных,1
+Nginx,Разработка ПО,1
+Nginx,Решение проблем,1
+Nginx,СУБД,1
+Nginx,"Способность анализировать проблемы, эффективно искать пути их решения",1
+Nginx,Техническая поддержка,1
+Nginx,Умение работать в условиях многозадачности,1
+Nginx HTTP Server,ODBS,1
+Nginx HTTP Server,PostgreSQL,1
+Nginx HTTP Server,Python,1
+Nginx HTTP Server,REST,1
+Nginx HTTP Server,REST API,1
+NiFi,PostgreSQL,1
+NiFi,Redis,1
+NoSQL,Prometheus,1
+NoSQL,Puppet,1
+NoSQL,Python,1
+NoSQL,RESTful,1
+NoSQL,SOLID,1
+NoSQL,SQL,1
+NoSQL,Terraform,1
+NoSQL,WPF,1
+Node.js,TeamCity,1
+Node.js,Terraform,1
+Node.js,Websockets,1
+Node.js,kafka,1
+ODBS,PostgreSQL,1
+ODBS,Python,1
+ODBS,REST,1
+ODBS,REST API,1
+OKD,PostgreSQL,1
+OKD,Prometheus,1
+OKD,TeamCity,1
+ORACLE,Prometheus,1
+ORACLE,Python,1
+ORACLE,Zabbix,1
+ORACLE,Zipkin,1
+ORACLE,Высшее образование,1
+ORACLE,КриптоПро CSP,1
+ORACLE,СУБД,1
+OSA,SAMM,1
+OSA,SAST,1
+OSA,SCA,1
+OSA,SSDLC,1
+OSA,appsec,1
+OSA,ci/cd security,1
+OSA,cloud security,1
+OSA,container security,1
+OSA,kubernetes/docker,1
+OWASP,Python,1
+OWASP,gitlab,1
+OWASP,Администрирование,1
+OWASP,Администрирование серверов Linux,1
+OWASP,Информационная безопасность,1
+Open Source,PowerShell,1
+Open Source,Python,1
+Open Source,RedHat,1
+Open Source,Splunk Enterprise,1
+Open Source,TCP/IP,1
+Open Source,Unix,1
+Open Source,Администрирование серверов Linux,1
+OpenNebula,Proxmox,1
+OpenNebula,RabbitMQ,1
+OpenNebula,Ред ОС,1
+OpenShift,Prometeus,1
+OpenShift,Prometheus,1
+OpenShift,Python,1
+OpenShift,SQL,1
+OpenShift,SSL\MTLS,1
+OpenShift,Zabbix,1
+OpenStack,Proxmox,1
+OpenStack,SDN,1
+OpenStack,SDS,1
+OpenStack,TPC-DS,1
+OpenStack,TPC-H,1
+OpenStack,TeamCity,1
+OpenStack,VMware,1
+OpenStack,Yandex Cloud,1
+OpenStack,СУБД,1
+PGBouncer,Patroni,1
+PGBouncer,PostgreSQL,1
+PGBouncer,Python,1
+PGBouncer,Sentry,1
+PGBouncer,TeamCity,1
+PGBouncer,Telegraf,1
+PGBouncer,keepalived,1
+Patroni,PostgreSQL,1
+Patroni,Python,1
+Patroni,Sentry,1
+Patroni,TeamCity,1
+Patroni,Telegraf,1
+Patroni,keepalived,1
+Perl,PostgreSQL,1
+PostgreSQL,Proxmox VE,1
+PostgreSQL,REST,1
+PostgreSQL,RHEL,1
+PostgreSQL,RedOS,1
+PostgreSQL,SDN,1
+PostgreSQL,SDS,1
+PostgreSQL,SIP,1
+PostgreSQL,Sentry,1
+PostgreSQL,Spark,1
+PostgreSQL,TPC-DS,1
+PostgreSQL,TPC-H,1
+PostgreSQL,TSLREST API,1
+PostgreSQL,Telegraf,1
+PostgreSQL,Traefik,1
+PostgreSQL,Websockets,1
+PostgreSQL,Yandex Cloud,1
+PostgreSQL,Youtrack,1
+PostgreSQL,Zipkin,1
+PostgreSQL,awx,1
+PostgreSQL,composer / npm,1
+PostgreSQL,docker compose,1
+PostgreSQL,k8s,1
+PostgreSQL,keepalived,1
+PostgreSQL,kubernetes,1
+PostgreSQL,prometheus,1
+PostgreSQL,Автоматизация процессов,1
+PostgreSQL,Английский язык,1
+PostgreSQL,Виртуализация,1
+PostgreSQL,Высшее образование,1
+PostgreSQL,Грамотность,1
+PostgreSQL,Деловая коммуникация,1
+PostgreSQL,КриптоПро CSP,1
+PostgreSQL,Работа с большим объемом информации,1
+PostgreSQL,Сетевые технологии,1
+PostgreSQL,Управление командой,1
+PostgresSQL,КриптоПро,1
+PowerShell,Proxmox,1
+PowerShell,RedHat,1
+PowerShell,Site reliability engineering,1
+PowerShell,Splunk Enterprise,1
+PowerShell,TCP/IP,1
+PowerShell,Unix,1
+PowerShell,VMware,1
+PowerShell,Windows,1
+PowerShell,Windows Server,1
+Prometeus,SQL,1
+Prometeus,SSL\MTLS,1
+Prometheus,Proxmox VE,1
+Prometheus,Puppet,1
+Prometheus,RESTful,1
+Prometheus,Sentry,1
+Prometheus,Shell Scripting,1
+Prometheus,TeamCity,1
+Prometheus,Traefik,1
+Prometheus,Ubuntu,1
+Prometheus,VMware,1
+Prometheus,VPN,1
+Prometheus,Vault,1
+Prometheus,Windows,1
+Prometheus,Zipkin,1
+Prometheus,apache,1
+Prometheus,k8s,1
+Prometheus,Английский язык,1
+Prometheus,Деловое общение,1
+Proxmox,Python,1
+Proxmox,RabbitMQ,1
+Proxmox,VMware,1
+Proxmox,Windows,1
+Proxmox,Ред ОС,1
+Proxmox VE,Redis,1
+Proxmox VE,Traefik,1
+Proxmox VE,Vault,1
+Puppet,RESTful,1
+Puppet,Terraform,1
+Python,REST,1
+Python,RESTful,1
+Python,RabbitMQ,1
+Python,RedHat,1
+Python,SDN,1
+Python,SDS,1
+Python,SRE,1
+Python,Scripting,1
+Python,Site reliability engineering,1
+Python,Splunk Enterprise,1
+Python,TPC-DS,1
+Python,TPC-H,1
+Python,Unix,1
+Python,Windows,1
+Python,Windows Server,1
+Python,cmake,1
+Python,gitlab,1
+Python,k8s,1
+Python,kafka,1
+Python,keepalived,1
+Python,kubernetes,1
+Python,make,1
+Python,prometheus,1
+Python,Автоматизация,1
+Python,Автоматизация процессов,1
+Python,Администрирование,1
+Python,Высшее образование,1
+Python,Грамотность,1
+Python,Информационная безопасность,1
+Python,Настройка VPS/VDS серверов,1
+Python,Продвинутый пользователь ПК,1
+Python,Работа с большим объемом информации,1
+REST,REST API,1
+REST,SOAP,1
+REST,UML,1
+REST,jira,1
+REST API,Unit Testing,1
+RESTful,Terraform,1
+RHEL,TCP/IP,1
+RHEL,Ubuntu,1
+RabbitMQ,Ред ОС,1
+RedHat,Splunk Enterprise,1
+RedHat,TCP/IP,1
+RedHat,Unix,1
+RedHat,Администрирование серверов Linux,1
+RedOS,Redis,1
+RedOS,Youtrack,1
+RedOS,Администрирование серверов Linux,1
+Redis,Traefik,1
+Redis,Vault,1
+Redis,Youtrack,1
+Redis,awx,1
+Redis,kafka,1
+Redis,Администрирование серверов Linux,1
+Redmine,Zabbix,1
+Redmine,Администрирование серверов Linux,1
+SAMM,SAST,1
+SAMM,SCA,1
+SAMM,SSDLC,1
+SAMM,appsec,1
+SAMM,ci/cd security,1
+SAMM,cloud security,1
+SAMM,container security,1
+SAMM,kubernetes/docker,1
+SAST,SCA,1
+SAST,SSDLC,1
+SAST,appsec,1
+SAST,ci/cd security,1
+SAST,cloud security,1
+SAST,container security,1
+SAST,kubernetes/docker,1
+SCA,SSDLC,1
+SCA,appsec,1
+SCA,ci/cd security,1
+SCA,cloud security,1
+SCA,container security,1
+SCA,kubernetes/docker,1
+SDN,SDS,1
+SDN,TPC-DS,1
+SDN,TPC-H,1
+SDN,VMware,1
+SDN,Yandex Cloud,1
+SDN,СУБД,1
+SDS,TPC-DS,1
+SDS,TPC-H,1
+SDS,VMware,1
+SDS,Yandex Cloud,1
+SDS,СУБД,1
+SIP,docker compose,1
+SIP,Виртуализация,1
+SIP,Сетевые технологии,1
+SOAP,UML,1
+SOAP,jira,1
+SOLID,SQL,1
+SOLID,WPF,1
+SQL,SSL\MTLS,1
+SQL,WPF,1
+SQL,Yandex Cloud,1
+SQL,Zipkin,1
+SQL,k8s,1
+SQL,Автоматизация процессов,1
+SQL,Автоматизация технологических процессов,1
+SQL,Администрирование,1
+SQL,Английский язык,1
+SQL,Высшее образование,1
+SQL,Информационные технологии,1
+SQL,Работа с базами данных,1
+SQL,Работа с большим объемом информации,1
+SQL,Разработка ПО,1
+SQL,Управление проектами,1
+SSDLC,appsec,1
+SSDLC,ci/cd security,1
+SSDLC,cloud security,1
+SSDLC,container security,1
+SSDLC,kubernetes/docker,1
+"ST, Atmel",TCP-IP/Modbus TCP/Modbus RTU,1
+Scripting,Настройка VPS/VDS серверов,1
+Scripting,Продвинутый пользователь ПК,1
+Sentry,Ubuntu,1
+Sentry,VPN,1
+Sentry,Yandex Cloud,1
+Sentry,keepalived,1
+SigNoz,Terraform,1
+SigNoz,k8s,1
+Site reliability engineering,Windows Server,1
+Spark,Terraform,1
+Spark,VMware,1
+Splunk Enterprise,TCP/IP,1
+Splunk Enterprise,Unix,1
+Splunk Enterprise,Администрирование серверов Linux,1
+TCP/IP,TSLREST API,1
+TCP/IP,Unix,1
+TCP/IP,composer / npm,1
+TCP/IP,Администрирование серверов Linux,1
+TPC-DS,TPC-H,1
+TPC-DS,VMware,1
+TPC-DS,Yandex Cloud,1
+TPC-DS,СУБД,1
+TPC-H,VMware,1
+TPC-H,Yandex Cloud,1
+TPC-H,СУБД,1
+TSLREST API,Zabbix,1
+TSLREST API,composer / npm,1
+TeamCity,Zabbix,1
+TeamCity,kafka,1
+TeamCity,keepalived,1
+Telegraf,keepalived,1
+Terraform,VMware,1
+Terraform,Yandex Cloud,1
+Terraform,Администрирование,1
+Terraform,Базы данных,1
+Terraform,Информационные технологии,1
+Terraform,Работа с базами данных,1
+Terraform,Разработка ПО,1
+Traefik,Vault,1
+UML,jira,1
+Ubuntu,Unix,1
+Ubuntu,VMware,1
+Ubuntu,VPN,1
+Ubuntu,Yandex Cloud,1
+Ubuntu,Zabbix,1
+VMware,Windows,1
+VMware,Yandex Cloud,1
+VMware,СУБД,1
+VPN,Yandex Cloud,1
+Windows 7,Администрирование,1
+Windows 7,Администрирование серверов Linux,1
+Windows Server,Техническая поддержка,1
+Yandex Cloud,Администрирование,1
+Yandex Cloud,Администрирование серверов Linux,1
+Yandex Cloud,Базы данных,1
+Yandex Cloud,Информационные технологии,1
+Yandex Cloud,Мониторинг,1
+Yandex Cloud,Работа с базами данных,1
+Yandex Cloud,Разработка ПО,1
+Yandex Cloud,Решение проблем,1
+Youtrack,Администрирование серверов Linux,1
+Zabbix,Zipkin,1
+Zabbix,composer / npm,1
+Zabbix,k8s,1
+Zabbix,kubernetes,1
+Zabbix,prometheus,1
+Zabbix,Вовлеченность в проекты,1
+Zabbix,Грамотность,1
+Zabbix,Работа в команде,1
+Zabbix,"Способность анализировать проблемы, эффективно искать пути их решения",1
+Zabbix,Умение работать в условиях многозадачности,1
+Zipkin,Администрирование серверов Linux,1
+ansible,elk,1
+apache,Администрирование серверов Linux,1
+apache,Деловое общение,1
+appsec,ci/cd security,1
+appsec,cloud security,1
+appsec,container security,1
+appsec,kubernetes/docker,1
+awx,kafka,1
+ci/cd security,cloud security,1
+ci/cd security,container security,1
+ci/cd security,kubernetes/docker,1
+cloud security,container security,1
+cloud security,kubernetes/docker,1
+cmake,make,1
+cmake,Администрирование серверов Linux,1
+container security,kubernetes/docker,1
+docker,gtflow,1
+docker compose,Виртуализация,1
+docker compose,Сетевые технологии,1
+gitlab,Администрирование,1
+gitlab,Администрирование серверов Linux,1
+gitlab,Информационная безопасность,1
+k8s,visiology,1
+kafka,kubernetes,1
+kafka,prometheus,1
+kubernetes,prometheus,1
+loki,opentelemetry,1
+make,Администрирование серверов Linux,1
+Автоматизация процессов,Администрирование серверов Linux,1
+Автоматизация процессов,Работа с большим объемом информации,1
+Автоматизация технологических процессов,Управление проектами,1
+Администрирование,Базы данных,1
+Администрирование,Информационная безопасность,1
+Администрирование,Информационные технологии,1
+Администрирование,Работа с базами данных,1
+Администрирование,Разработка ПО,1
+Администрирование,СУБД,1
+Администрирование серверов Linux,Английский язык,1
+Администрирование серверов Linux,Вовлеченность в проекты,1
+Администрирование серверов Linux,Деловое общение,1
+Администрирование серверов Linux,Информационная безопасность,1
+Администрирование серверов Linux,Мониторинг,1
+Администрирование серверов Linux,Работа в команде,1
+Администрирование серверов Linux,Работа с большим объемом информации,1
+Администрирование серверов Linux,Решение проблем,1
+Администрирование серверов Linux,"Способность анализировать проблемы, эффективно искать пути их решения",1
+Администрирование серверов Linux,Умение работать в условиях многозадачности,1
+Администрирование серверов Windows,Настройка серверов,1
+Базы данных,Информационные технологии,1
+Базы данных,Работа с базами данных,1
+Базы данных,Разработка ПО,1
+Базы данных,СУБД,1
+Виртуализация,Сетевые технологии,1
+Вовлеченность в проекты,Работа в команде,1
+Вовлеченность в проекты,"Способность анализировать проблемы, эффективно искать пути их решения",1
+Вовлеченность в проекты,Умение работать в условиях многозадачности,1
+Высшее образование,СУБД,1
+Деловая коммуникация,Управление командой,1
+Информационные технологии,Работа с базами данных,1
+Информационные технологии,Разработка ПО,1
+Информационные технологии,СУБД,1
+Мониторинг,Решение проблем,1
+Настройка VPS/VDS серверов,Продвинутый пользователь ПК,1
+Работа в команде,"Способность анализировать проблемы, эффективно искать пути их решения",1
+Работа в команде,Умение работать в условиях многозадачности,1
+Работа с базами данных,Разработка ПО,1
+Работа с базами данных,СУБД,1
+Разработка ПО,СУБД,1
+"Способность анализировать проблемы, эффективно искать пути их решения",Умение работать в условиях многозадачности,1

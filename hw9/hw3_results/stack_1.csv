@@ -1,0 +1,287 @@
+skill_1,vacancies
+Linux,138
+Docker,97
+Kubernetes,96
+Ansible,78
+Python,77
+PostgreSQL,65
+Bash,62
+DevOps,62
+Grafana,57
+CI/CD,53
+Jenkins,47
+Git,44
+Prometheus,43
+Администрирование серверов Linux,40
+Zabbix,36
+ELK,34
+Gitlab,32
+Nginx,31
+Terraform,31
+SQL,27
+Kafka,19
+Elasticsearch,18
+MySQL,14
+GitLab CI,12
+MS SQL,12
+Redis,12
+Java,11
+AWS,10
+TCP/IP,10
+Ubuntu,10
+MongoDB,9
+TeamCity,9
+RabbitMQ,8
+СУБД,8
+IaC,6
+MS SQL Server,6
+Node.js,6
+PowerShell,6
+Базы данных,6
+CentOS,5
+ClickHouse,5
+GitLab,5
+Groovy,5
+JavaScript,5
+Kibana,5
+ORACLE,5
+Sentry,5
+Yandex Cloud,5
+devops,5
+Atlassian Confluence,4
+Atlassian Jira,4
+Azure,4
+CMake,4
+Debian,4
+Diamond,4
+Filebeat,4
+Golang,4
+Graphite,4
+Helm,4
+OpenStack,4
+PHP,4
+REST API,4
+Telegraf,4
+Ubuntu Server,4
+Unix,4
+VMware,4
+k8s,4
+Администрирование серверов Windows,4
+Astra Linux,3
+Clickhouse,3
+Docker-compose,3
+Gitlab CI,3
+Loki,3
+OpenShift,3
+Proxmox,3
+kafka,3
+Администрирование,3
+Ответственность,3
+1С: Предприятие 8,2
+API,2
+Apache Kafka,2
+Apache Tomcat,2
+Azure DevOps,2
+Barman,2
+Bitbucket,2
+Camunda,2
+Camunda BPM,2
+Ci/CD,2
+CircleCI,2
+ELK Stack,2
+ElasticSearch,2
+Embedded Camunda,2
+Go,2
+HAProxy,2
+HTTP,2
+Hadoop,2
+K8s,2
+MS Azure DevOps Server,2
+NETWORK,2
+NoSQL,2
+PXE,2
+Puppet,2
+REST,2
+Shell Scripting,2
+Vault,2
+Windows Server,2
+docker,2
+Автоматизация процессов,2
+Администрирование ОС,2
+Английский язык,2
+Сontainerd,2
+1С: Предприятие,1
+1С: Управление Торговлей,1
+ARM контроллеры,1
+Active Directory,1
+Airflow,1
+Alertmanager,1
+Ansi C++,1
+Apache,1
+Apache Maven,1
+ArgoCD,1
+AstraLinux,1
+BSIMM,1
+BackupPC,1
+Bacula,1
+Bareos,1
+C#,1
+C++,1
+CI\CD,1
+CSS,1
+Cassandra,1
+Centos Stream,1
+Ceph,1
+Circle CI,1
+Cl\CD,1
+Cluster Autoscaler,1
+Computer troubleshooting,1
+Consul,1
+DAST,1
+Debian GNU/Linux,1
+DevSecOps,1
+Docker Swarm,1
+Docker swarm,1
+Doker,1
+Etcd,1
+FreeBSD,1
+Fullstack,1
+GO,1
+Gerrit,1
+GitLab CI/CD,1
+Gitlab-CI,1
+GitlabCI,1
+Grafana / Zabbix,1
+Grafanagithub,1
+Graphana,1
+Graylog,1
+Greenplum,1
+HPA,1
+HTML,1
+HTTPS,1
+Harbor,1
+Helm charts,1
+Hyper-V,1
+IAR Embeded Workbench,1
+IIS,1
+Intellij IDEA,1
+Jira,1
+K8S,1
+KVM,1
+Kestrel,1
+Keycloak,1
+Kustomize,1
+LINQ,1
+Libvirtd,1
+Linux Server,1
+Linux Ubuntu,1
+Logstash,1
+MSSQL,1
+MVC,1
+Maven,1
+MikroTik,1
+MinIO,1
+NATS,1
+Nexus,1
+Nginx HTTP Server,1
+NiFi,1
+ODBS,1
+OKD,1
+OSA,1
+OWASP,1
+Open Source,1
+OpenNebula,1
+PGBouncer,1
+Patroni,1
+Perl,1
+PostgresSQL,1
+Prometeus,1
+Proxmox VE,1
+RESTful,1
+RHEL,1
+RedHat,1
+RedOS,1
+Redmine,1
+SAMM,1
+SAST,1
+SCA,1
+SDN,1
+SDS,1
+SIP,1
+SOAP,1
+SOLID,1
+SRE,1
+SSDLC,1
+SSL\MTLS,1
+"ST, Atmel",1
+Scripting,1
+SigNoz,1
+Site reliability engineering,1
+Spark,1
+Splunk Enterprise,1
+TCP-IP/Modbus TCP/Modbus RTU,1
+TPC-DS,1
+TPC-H,1
+TSLREST API,1
+Traefik,1
+UML,1
+Unit Testing,1
+VPN,1
+WPF,1
+Websockets,1
+Windows,1
+Windows 7,1
+Youtrack,1
+Zipkin,1
+ansible,1
+apache,1
+appsec,1
+awx,1
+ci/cd security,1
+cloud security,1
+cmake,1
+composer / npm,1
+container security,1
+docker compose,1
+elk,1
+gitlab,1
+gtflow,1
+jira,1
+keepalived,1
+kibana,1
+kubernetes,1
+kubernetes/docker,1
+loki,1
+make,1
+opentelemetry,1
+prometheus,1
+visiology,1
+Автоматизация,1
+Автоматизация технологических процессов,1
+Виртуализация,1
+Вовлеченность в проекты,1
+Высшее образование,1
+Грамотность,1
+Деловая коммуникация,1
+Деловое общение,1
+Информационная безопасность,1
+Информационные технологии,1
+КриптоПро,1
+КриптоПро CSP,1
+Мониторинг,1
+Настройка VPS/VDS серверов,1
+Настройка серверов,1
+Продвинутый пользователь ПК,1
+Работа в команде,1
+Работа с базами данных,1
+Работа с большим объемом информации,1
+Разработка ПО,1
+Ред ОС,1
+Решение проблем,1
+Сетевые технологии,1
+"Способность анализировать проблемы, эффективно искать пути их решения",1
+Техническая поддержка,1
+Умение работать в условиях многозадачности,1
+Управление командой,1
+Управление проектами,1
+Яндекс Клауд,1

@@ -1,0 +1,18 @@
+### pod/full-tuned-8dwtp
+прочитан s3://hh-lake/raw/hh_vacancies.jsonl целиком: 54994037 байт
+разобрано вакансий: 10000
+строк 10000, DevOps 289, время 0.53 с
+stack_1: 286 различных / 1739 всего, stack_2: 2994 различных / 8496 всего, stack_3: 15344 различных / 32294 всего
+топ-10 пар:
+  Docker + Linux           69
+  Ansible + Linux          64
+  Docker + Kubernetes      59
+  Kubernetes + Linux       59
+  Bash + Linux             50
+  Ansible + Kubernetes     48
+  Linux + Python           47
+  DevOps + Linux           46
+  Grafana + Linux          43
+  Ansible + Docker         42
+результат: s3://hh-lake/results/devops/k8s/full-tuned/stack_{1,2,3}.csv
+full: пик памяти контейнера (memory.peak) 272.9 MiB, предел 336 MiB

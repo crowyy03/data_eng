@@ -1,0 +1,12 @@
+### pod/skill-parts-0-gvqzp
+под skill-parts-0, индекс 0 из 4: части файла [0, 1, 2, 3] (байты 0..16777216), строк 2991, DevOps 94, 0.11 с -> s3://hh-lake/results/devops/k8s/parallel/parts/part-00.json
+part 0: пик памяти контейнера (memory.peak) 56.7 MiB, предел 80 MiB
+### pod/skill-parts-1-8t692
+под skill-parts-1, индекс 1 из 4: части файла [4, 5, 6, 7] (байты 16777216..33554432), строк 3050, DevOps 97, 0.12 с -> s3://hh-lake/results/devops/k8s/parallel/parts/part-01.json
+part 1: пик памяти контейнера (memory.peak) 60.8 MiB, предел 80 MiB
+### pod/skill-parts-2-w8j99
+под skill-parts-2, индекс 2 из 4: части файла [8, 9, 10, 11] (байты 33554432..50331648), строк 3130, DevOps 72, 0.13 с -> s3://hh-lake/results/devops/k8s/parallel/parts/part-02.json
+part 2: пик памяти контейнера (memory.peak) 57.1 MiB, предел 80 MiB
+### pod/skill-parts-3-lhcvh
+под skill-parts-3, индекс 3 из 4: части файла [12, 13] (байты 50331648..54994037), строк 829, DevOps 26, 0.04 с -> s3://hh-lake/results/devops/k8s/parallel/parts/part-03.json
+part 3: пик памяти контейнера (memory.peak) 49.2 MiB, предел 80 MiB

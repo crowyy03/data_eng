@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Топик answers: ответ модели по одной вакансии",
+  "type": "object",
+  "properties": {
+    "vacancy_id": {"type": "integer", "description": "номер вакансии на hh.ru, он же ключ сообщения"},
+    "grade": {"enum": ["junior", "middle", "senior", "lead"], "description": "грейд"},
+    "work_format": {"enum": ["офис", "гибрид", "удалённо", "не указано"], "description": "формат работы"},
+    "model": {"type": "string", "minLength": 1, "description": "название модели в Ollama"},
+    "answered_at": {"type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}$", "description": "время ответа, ISO 8601, UTC"}
+  },
+  "required": ["vacancy_id", "grade", "work_format", "model", "answered_at"],
+  "additionalProperties": false
+}

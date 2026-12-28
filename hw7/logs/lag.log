@@ -1,0 +1,38 @@
+# время | GROUP TOPIC PARTITION CURRENT-OFFSET LOG-END-OFFSET LAG CONSUMER-ID HOST CLIENT-ID
+2026-12-28T11:09:45 decision-service vacancies       0          1               150             149             rdkafka-13777557-355e-4dd6-8f7d-974cf3502632 /172.22.0.5     rdkafka
+2026-12-28T11:09:51 decision-service vacancies       0          6               150             144             rdkafka-13777557-355e-4dd6-8f7d-974cf3502632 /172.22.0.5     rdkafka
+2026-12-28T11:09:58 decision-service vacancies       0          12              150             138             rdkafka-13777557-355e-4dd6-8f7d-974cf3502632 /172.22.0.5     rdkafka
+2026-12-28T11:10:04 decision-service vacancies       0          19              150             131             rdkafka-13777557-355e-4dd6-8f7d-974cf3502632 /172.22.0.5     rdkafka
+2026-12-28T11:10:11 decision-service vacancies       0          22              150             128             rdkafka-13777557-355e-4dd6-8f7d-974cf3502632 /172.22.0.5     rdkafka
+2026-12-28T11:10:17 decision-service vacancies       0          25              150             125             rdkafka-13777557-355e-4dd6-8f7d-974cf3502632 /172.22.0.5     rdkafka
+2026-12-28T11:10:23 decision-service vacancies       0          30              150             120             rdkafka-13777557-355e-4dd6-8f7d-974cf3502632 /172.22.0.5     rdkafka
+2026-12-28T11:10:30 decision-service vacancies       0          34              150             116             rdkafka-13777557-355e-4dd6-8f7d-974cf3502632 /172.22.0.5     rdkafka
+2026-12-28T11:10:36 decision-service vacancies       0          40              150             110             rdkafka-13777557-355e-4dd6-8f7d-974cf3502632 /172.22.0.5     rdkafka
+2026-12-28T11:10:43 decision-service vacancies       0          46              150             104             rdkafka-13777557-355e-4dd6-8f7d-974cf3502632 /172.22.0.5     rdkafka
+2026-12-28T11:10:49 decision-service vacancies       0          51              150             99              rdkafka-13777557-355e-4dd6-8f7d-974cf3502632 /172.22.0.5     rdkafka
+2026-12-28T11:10:55 decision-service vacancies       0          56              150             94              rdkafka-13777557-355e-4dd6-8f7d-974cf3502632 /172.22.0.5     rdkafka
+2026-12-28T11:11:02 decision-service vacancies       0          62              150             88              rdkafka-13777557-355e-4dd6-8f7d-974cf3502632 /172.22.0.5     rdkafka
+2026-12-28T11:11:08 decision-service vacancies       0          67              150             83              rdkafka-13777557-355e-4dd6-8f7d-974cf3502632 /172.22.0.5     rdkafka
+2026-12-28T11:11:14 decision-service vacancies       0          72              150             78              rdkafka-13777557-355e-4dd6-8f7d-974cf3502632 /172.22.0.5     rdkafka
+2026-12-28T11:11:21 decision-service vacancies       0          77              150             73              rdkafka-13777557-355e-4dd6-8f7d-974cf3502632 /172.22.0.5     rdkafka
+2026-12-28T11:11:22 === decision-service убит (SIGKILL), пауза 120 с
+2026-12-28T11:11:52 decision-service vacancies       0          78              150             72              -               -               -
+2026-12-28T11:12:24 decision-service vacancies       0          78              150             72              -               -               -
+2026-12-28T11:12:55 decision-service vacancies       0          78              150             72              -               -               -
+2026-12-28T11:13:27 === decision-service запущен снова
+2026-12-28T11:13:32 decision-service vacancies       0          82              150             68              rdkafka-c7af3734-4e50-4790-8522-9d239f259096 /172.22.0.5     rdkafka
+2026-12-28T11:13:38 decision-service vacancies       0          87              150             63              rdkafka-c7af3734-4e50-4790-8522-9d239f259096 /172.22.0.5     rdkafka
+2026-12-28T11:13:45 decision-service vacancies       0          91              150             59              rdkafka-c7af3734-4e50-4790-8522-9d239f259096 /172.22.0.5     rdkafka
+2026-12-28T11:13:51 decision-service vacancies       0          95              150             55              rdkafka-c7af3734-4e50-4790-8522-9d239f259096 /172.22.0.5     rdkafka
+2026-12-28T11:13:57 decision-service vacancies       0          100             150             50              rdkafka-c7af3734-4e50-4790-8522-9d239f259096 /172.22.0.5     rdkafka
+2026-12-28T11:14:04 decision-service vacancies       0          105             150             45              rdkafka-c7af3734-4e50-4790-8522-9d239f259096 /172.22.0.5     rdkafka
+2026-12-28T11:14:10 decision-service vacancies       0          110             150             40              rdkafka-c7af3734-4e50-4790-8522-9d239f259096 /172.22.0.5     rdkafka
+2026-12-28T11:14:17 decision-service vacancies       0          114             150             36              rdkafka-c7af3734-4e50-4790-8522-9d239f259096 /172.22.0.5     rdkafka
+2026-12-28T11:14:23 decision-service vacancies       0          120             150             30              rdkafka-c7af3734-4e50-4790-8522-9d239f259096 /172.22.0.5     rdkafka
+2026-12-28T11:14:29 decision-service vacancies       0          125             150             25              rdkafka-c7af3734-4e50-4790-8522-9d239f259096 /172.22.0.5     rdkafka
+2026-12-28T11:14:36 decision-service vacancies       0          131             150             19              rdkafka-c7af3734-4e50-4790-8522-9d239f259096 /172.22.0.5     rdkafka
+2026-12-28T11:14:42 decision-service vacancies       0          135             150             15              rdkafka-c7af3734-4e50-4790-8522-9d239f259096 /172.22.0.5     rdkafka
+2026-12-28T11:14:49 decision-service vacancies       0          140             150             10              rdkafka-c7af3734-4e50-4790-8522-9d239f259096 /172.22.0.5     rdkafka
+2026-12-28T11:14:55 decision-service vacancies       0          143             150             7               rdkafka-c7af3734-4e50-4790-8522-9d239f259096 /172.22.0.5     rdkafka
+2026-12-28T11:15:01 decision-service vacancies       0          148             150             2               rdkafka-c7af3734-4e50-4790-8522-9d239f259096 /172.22.0.5     rdkafka
+2026-12-28T11:15:08 decision-service vacancies       0          150             150             0               rdkafka-c7af3734-4e50-4790-8522-9d239f259096 /172.22.0.5     rdkafka

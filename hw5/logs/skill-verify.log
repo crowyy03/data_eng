@@ -1,0 +1,16 @@
+### pod/skill-verify-2vpj6
+stack_1: k8s 286 / 1739, ДЗ 3 286 / 1739 -> совпадает
+stack_2: k8s 2994 / 8496, ДЗ 3 2994 / 8496 -> совпадает
+stack_3: k8s 15344 / 32294, ДЗ 3 15344 / 32294 -> совпадает
+топ-10 пар: k8s | ДЗ 3
+  Docker + Linux            69 | Docker + Linux            69
+  Ansible + Linux           64 | Ansible + Linux           64
+  Docker + Kubernetes       59 | Docker + Kubernetes       59
+  Kubernetes + Linux        59 | Kubernetes + Linux        59
+  Bash + Linux              50 | Bash + Linux              50
+  Ansible + Kubernetes      48 | Ansible + Kubernetes      48
+  Linux + Python            47 | Linux + Python            47
+  DevOps + Linux            46 | DevOps + Linux            46
+  Grafana + Linux           43 | Grafana + Linux           43
+  Ansible + Docker          42 | Ansible + Docker          42
+ИТОГ: топ-10 и все сочетания совпадают с ДЗ 3

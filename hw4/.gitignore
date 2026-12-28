@@ -1,0 +1,7 @@
+client/
+.venv/
+__pycache__/
+tools/
+.DS_Store
+zk/*/data/version-2/
+zk/*/data/zookeeper_server.pid

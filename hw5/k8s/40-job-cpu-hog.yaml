@@ -1,0 +1,18 @@
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: cpu-hog
+  namespace: hh
+spec:
+  backoffLimit: 0
+  template:
+    spec:
+      restartPolicy: Never
+      containers:
+        - name: burn
+          image: skill-pairs:1.0
+          imagePullPolicy: Never
+          args: ["burn", "--seconds", "45"]
+          resources:
+            requests: {cpu: "11500m", memory: "64Mi"}
+            limits: {cpu: "11500m", memory: "64Mi"}

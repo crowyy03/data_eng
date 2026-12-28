@@ -1,0 +1,263 @@
+group,vacancy_id,name,grade,work_format,model
+0,70061260,DevOps инженер по поддержке прикладного решения 1С:ЗУП,middle,гибрид,d3:2b
+0,101711386,DevOps инженер по поддержке прикладного решения,middle,гибрид,d3:2b
+1,88097728,DataOps инженер,middle,не указано,d3:2b
+1,105732505,DevOps инженер,middle,не указано,d3:2b
+2,89160658,Младший (Junior) DevOps инженер в Банк,junior,гибрид,d3:2b
+2,102671564,Младший (Junior) DevOps/Middle инженер в Банк,middle,гибрид,d3:2b
+3,89418961,Senior DevOps / Системный инженер,senior,гибрид,d3:2b
+3,91710280,Senior DevOps engineer / SRE / Системный инженер,senior,гибрид,d3:2b
+4,89886619,DevOps Engineer (Платформа и интеграции),middle,гибрид,d3:2b
+4,105840562,DevOps Engineer (Platform&Integrations),middle,гибрид,d3:2b
+5,90292999,DevOps / SRE специалист,middle,удалённо,d3:2b
+5,100601625,Infrastructure Engineer,middle,удалённо,d3:2b
+6,90374247,DevOps Junior,junior,офис,d3:2b
+6,93075763,Системный администратор\DevOps Junior,junior,офис,d3:2b
+7,90404850,Devops,senior,гибрид,d3:2b
+7,90608024,Инженер IT инфраструктуры,senior,гибрид,d3:2b
+8,90526923,DevOps инженер,middle,гибрид,d3:2b
+8,94907915,DevOps,middle,гибрид,d3:2b
+9,90673692,DevOps инженер (Middle\Remote),middle,удалённо,d3:2b
+9,93787121,DevOps инженер (Remote),middle,удалённо,d3:2b
+10,90791408,Старший инженер (Kafka),senior,не указано,d3:2b
+10,91996744,Старший Devops инженер (Kafka),senior,не указано,d3:2b
+11,90875691,Engineer DevOps,middle,удалённо,d3:2b
+11,98335792,DevOps специалист,middle,удалённо,d3:2b
+12,90886464,DevOps-инженер,middle,гибрид,d3:2b
+12,93276356,Middle / Senior DevOps-инженер (удаленно),middle,удалённо,d3:2b
+13,90913678,DevOps engineer / Системный инженер,middle,не указано,d3:2b
+13,90913699,DevOps engineer/ Системный инженер,middle,офис,d3:2b
+14,90940112,DevOps Trainee,junior,офис,d3:2b
+14,91183213,Системный инженер / DevOps инженер (стажер),junior,офис,d3:2b
+15,91022741,Инженер по сопровождению Kubernetes (SberInfra),middle,офис,d3:2b
+15,92327930,Инженер по сопровождению (платформа Managed Kubernetes),middle,офис,d3:2b
+16,91106000,Ведущий DevOps-инженер (удаленно),senior,удалённо,d3:2b
+16,94006914,DevOps специалист (удаленно),middle,удалённо,d3:2b
+17,91259813,Инженер технической поддержки облачных сервисов,middle,офис,d3:2b
+17,105213727,Старший инженер технической поддержки облачных сервисов,senior,офис,d3:2b
+18,91324244,DevOps Engineer,middle,не указано,d3:2b
+18,99729346,DataOps Engineer,middle,не указано,d3:2b
+19,91384504,Middle Devops engineer,middle,гибрид,d3:2b
+19,98758792,Middle Devops engineer (Внедрение),middle,гибрид,d3:2b
+19,99040201,Devops engineer (Внедрение SLM),middle,гибрид,d3:2b
+20,91484251,Руководитель ИТ-отдела,lead,офис,d3:2b
+20,94358079,Руководитель ИТ-отдела (г.Липецк),lead,офис,d3:2b
+21,91808739,Администратор инфраструктуры виртуализации OpenStack,middle,не указано,d3:2b
+21,106906995,SRE OpenStack,middle,не указано,d3:2b
+22,91992055,Project manager,lead,не указано,d3:2b
+22,93740026,Devops -Team Lead,lead,не указано,d3:2b
+23,92151026,Системный администратор / junior DevOps,middle,офис,d3:2b
+23,92151413,DevOps Engineer (Junior),junior,офис,d3:2b
+24,92165988,DevOps Lead,lead,офис,d3:2b
+24,93144174,DevOps Senior,senior,офис,d3:2b
+25,92316202,Lead DevOps/SRE (удаленно),senior,удалённо,d3:2b
+25,105728000,Tech Lead DevOps/SRE (удаленно),senior,удалённо,d3:2b
+26,92355209,Системный администратор/DevOps,middle,гибрид,d3:2b
+26,103233336,DevOps инженер,middle,гибрид,d3:2b
+27,92383870,Начальник отдела администрирования информационных систем (Senior DevOps-инженер),senior,офис,d3:2b
+27,95911867,Руководитель отдела администрирования информационных систем (Senior DevOps-инженер),senior,офис,d3:2b
+28,92484054,DevOps-инженер (Linux),senior,гибрид,d3:2b
+28,100717855,DevOps-инженер,senior,гибрид,d3:2b
+29,92591147,Middle / Senior DevOps-инженер (удаленно),middle,удалённо,d3:2b
+29,103062720,Middle / Senior DevOps-инженер,middle,удалённо,d3:2b
+30,92741161,Специалист технической поддержки (помощник инженера/DevOps),middle,гибрид,d3:2b
+30,103474796,Инженер технической поддержки (помощник инженера/DevOps),middle,гибрид,d3:2b
+31,92927420,DataOps инженер,middle,удалённо,d3:2b
+31,94692596,DataOps инженер (портал gosuslugi.ru),middle,удалённо,d3:2b
+32,92976170,Devops,middle,не указано,d3:2b
+32,105996641,Devops специалист,middle,не указано,d3:2b
+33,93019818,DevOps специалист,middle,не указано,d3:2b
+33,101699856,Devops-инженер,middle,не указано,d3:2b
+34,93045367,Junior DevOps,middle,гибрид,d3:2b
+34,94773726,Junior DevOps specialist,middle,гибрид,d3:2b
+35,93047782,Devops инженер,middle,гибрид,d3:2b
+35,94933932,DevOps инженер,middle,гибрид,d3:2b
+35,94987526,DevOps,middle,гибрид,d3:2b
+35,95058137,DevOps (Middle/Senior),middle,удалённо,d3:2b
+35,105438753,DevOps-инженер,middle,гибрид,d3:2b
+35,107077266,DevOps engineer,middle,гибрид,d3:2b
+36,93054376,DevOps Specialist,middle,удалённо,d3:2b
+36,95070938,DevOps,middle,удалённо,d3:2b
+37,93091753,Системный администратор Linux/DevOps-инженер,middle,гибрид,d3:2b
+37,105641109,Системный администратор Linux,middle,гибрид,d3:2b
+38,93100446,Технический менеджер клиентов ML,senior,офис,d3:2b
+38,99248363,Технический эксперт ML,middle,офис,d3:2b
+39,93215400,Системный инженер/ администратор/ DevOps,middle,офис,d3:2b
+39,94841994,Системный инженер/администратор/DevOps engineer,middle,офис,d3:2b
+40,93228921,Junior DevOps инженер (удаленно),junior,удалённо,d3:2b
+40,107109231,DevOps инженер,middle,удалённо,d3:2b
+41,93297216,DevOps-инженер,middle,гибрид,d3:2b
+41,97613969,DevOps Engineer (Видеоплатформа и сервисы),middle,гибрид,d3:2b
+42,93306519,DevOps middle,middle,офис,d3:2b
+42,93306525,DevOps middle специалист,middle,не указано,d3:2b
+43,93476243,DevOps инженер,middle,гибрид,d3:2b
+43,93800944,DevOps-инженер,middle,гибрид,d3:2b
+44,93547918,Руководитель инфраструктуры,lead,удалённо,d3:2b
+44,96787382,Team/Tech Lead Devops,lead,удалённо,d3:2b
+45,93590831,"DevOps специалист (Непрерывное производство, проект НЛМК)",middle,удалённо,d3:2b
+45,94191209,"DevOps инженер (Непрерывное производство, проект НЛМК)",middle,удалённо,d3:2b
+46,93686075,Senior DevOps specialist (AI product),senior,удалённо,d3:2b
+46,93686076,Senior DevOps (AI product),senior,удалённо,d3:2b
+47,93775353,DevOps инженер,middle,не указано,d3:2b
+47,94622926,DevOps инженер (брокерский бизнес),middle,не указано,d3:2b
+48,93813313,DevOps инженер,middle,гибрид,d3:2b
+48,94202367,Devops инженер,middle,гибрид,d3:2b
+48,98182160,DevOps-Engineer,middle,гибрид,d3:2b
+49,93826567,Системный инженер/Администратор 1С,middle,офис,d3:2b
+49,105846944,Системный инженер/Администратор 1С/DevOps-инженер,middle,офис,d3:2b
+50,93893111,DevOps Engineer,middle,удалённо,d3:2b
+50,94200052,DevOps,middle,удалённо,d3:2b
+51,93972457,Ведущий SRE-менеджер,senior,офис,d3:2b
+51,93973503,SRE-менеджер,senior,офис,d3:2b
+52,94032843,DevOps‑инженер Junior,middle,гибрид,d3:2b
+52,104309353,DevOps Junior,middle,гибрид,d3:2b
+52,104309368,DevOps Junior specialist,middle,гибрид,d3:2b
+53,94173581,Senior DevOps Engineer (Remote),senior,удалённо,d3:2b
+53,98893865,DevOps Engineer,senior,удалённо,d3:2b
+53,105203352,DevOps Engineer Senior,senior,удалённо,d3:2b
+54,94327302,DevOps инженер,middle,удалённо,d3:2b
+54,100471252,DevOps инженер (middle/senior),middle,удалённо,d3:2b
+55,94343385,Системный администратор Linux/DevOps,middle,удалённо,d3:2b
+55,94627416,DevOps-инженер,middle,удалённо,d3:2b
+56,94638416,DevOps,middle,не указано,d3:2b
+56,94638512,DevOps инженер,middle,не указано,d3:2b
+57,94671259,Middle Automation Engineer [ИРТЕЯ],middle,офис,d3:2b
+57,101828490,Middle DevOps Engineer [ИРТЕЯ],middle,офис,d3:2b
+58,94671312,Senior Automation Engineer [ИРТЕЯ],senior,офис,d3:2b
+58,101829864,Senior DevOps Engineer [ИРТЕЯ],senior,офис,d3:2b
+59,94693601,DevOps инженер (CAE),middle,не указано,d3:2b
+59,105535543,DevOps инженер,middle,не указано,d3:2b
+60,94790343,0xFEEDC0DE DevOps - инженер / администратор / shaмастер,middle,удалённо,d3:2b
+60,106948868,0xFEEDC0DE DevOps - инженер / системный администратор / shaмастер,middle,удалённо,d3:2b
+61,94850097,DevOps,middle,удалённо,d3:2b
+61,99702095,Инженер DevOps,middle,удалённо,d3:2b
+62,94898436,"Инженер по развёртыванию программного обеспечения (продуктовая ИТ-компания, удаленно)",middle,удалённо,d3:2b
+62,94898441,"Инженер DevOps (продуктовая ИТ-компания, удаленно)",middle,удалённо,d3:2b
+63,95280715,Инженер технической поддержки / Стажер DevOps-инженер,junior,офис,d3:2b
+63,99473064,Junior Linux-администратор/Стажер DevOps-инженер,junior,офис,d3:2b
+64,96063584,DevOps-инженер,middle,удалённо,d3:2b
+64,97193870,DevOps engineer,middle,удалённо,d3:2b
+65,96177825,SRE/Sr DevOps в команду Stability/Server Core,senior,гибрид,d3:2b
+65,103486429,DevOps/SRE в команду Stability/Server Core,senior,гибрид,d3:2b
+66,96197427,Windows Administrator (Cyprus),middle,офис,d3:2b
+66,97421887,Windows Administrator (to Cyprus),middle,офис,d3:2b
+67,96256118,DevOps Engineer,senior,удалённо,d3:2b
+67,104704856,Senior DevOps,senior,удалённо,d3:2b
+68,96729498,DevOps engineer,senior,гибрид,d3:2b
+68,105454529,DevOps инженер,senior,гибрид,d3:2b
+69,96831800,Site Reliability Engineer/ SRE (разработчик PHP),middle,удалённо,d3:2b
+69,97904397,PHP разработчик/SRE,middle,удалённо,d3:2b
+70,97246046,DevOps-инженер,middle,офис,d3:2b
+70,100470682,Junior DevOps-инженер,middle,офис,d3:2b
+71,98090854,Junior Devops / Системный инженер,middle,офис,d3:2b
+71,107029911,DevOps-инженер,middle,офис,d3:2b
+72,98355012,DevOps Tech Lead / Техлид группы DevOps (Tatlin.Object),lead,гибрид,d3:2b
+72,98355013,DevOps Tech Lead / Руководитель группы DevOps (Tatlin.Object),lead,гибрид,d3:2b
+73,98556964,DevOps,middle,гибрид,d3:2b
+73,106629740,DevOps-инженер,middle,гибрид,d3:2b
+74,98811355,DevOps инженер (Junior+),middle,удалённо,d3:2b
+74,106342652,DevOps инженер (Junior),junior,удалённо,d3:2b
+75,98905448,Администратор баз данных / DBA (Junior),junior,гибрид,d3:2b
+75,98905452,Администратор баз данных / DBA,senior,гибрид,d3:2b
+76,99042904,DevOps,middle,гибрид,d3:2b
+76,105291195,DevOps-инженер,middle,гибрид,d3:2b
+77,99242537,DevOps инженер в команду Розница,middle,не указано,d3:2b
+77,105984214,DevOps инженер в команду (Розница),middle,не указано,d3:2b
+78,99583183,DevOps инженер,middle,гибрид,d3:2b
+78,104576634,DevOps инженер (Big data),middle,гибрид,d3:2b
+79,100289604,DevOps-инженер (High Middle),middle,гибрид,d3:2b
+79,102780199,DevOps-инженер (Middle),middle,гибрид,d3:2b
+80,100612821,Senior DevOps Engineer (Cyprus),senior,офис,d3:2b
+80,104821643,Senior DevOps Engineer / R&D Engineer (Cyprus),senior,офис,d3:2b
+81,100701949,SRE инженер,middle,гибрид,d3:2b
+81,106564261,Senior SRE инженер,senior,гибрид,d3:2b
+82,101279438,DevOps Engineer,middle,удалённо,d3:2b
+82,101279440,DevOps Engineer (middle),middle,удалённо,d3:2b
+82,103590497,Senior DevOps Engineer,senior,удалённо,d3:2b
+83,101339943,Консультант по ИС/ DevOps,middle,офис,d3:2b
+83,101607436,Системный администратор/DevOps,middle,офис,d3:2b
+84,101481091,Инженер по администрированию и поддержке баз данных/DevOps/Сетевой инженер,middle,офис,d3:2b
+84,105121728,Инженер по администрированию и поддержке баз данных,middle,офис,d3:2b
+85,101494010,Системный администратор/ DevOps-инженер,middle,офис,d3:2b
+85,104649112,Системный администратор/DevOps-инженер,middle,офис,d3:2b
+86,101874982,DevOps инженер,middle,гибрид,d3:2b
+86,103919460,DevOps - инженер,middle,гибрид,d3:2b
+87,102097961,DevOps разработчик,middle,гибрид,d3:2b
+87,105254095,DevOps специалист,middle,гибрид,d3:2b
+88,102171699,Junior Devops/Системный инженер,junior,офис,d3:2b
+88,106040355,Devops/Системный инженер,middle,офис,d3:2b
+89,102241197,DevOps-инженер в Офис (office),middle,офис,d3:2b
+89,104349960,DevOps-инженер (работа в офисе),middle,офис,d3:2b
+90,102250851,Ведущий инженер эксплуатации / Инженер технической поддержки (L2),senior,офис,d3:2b
+90,104727719,Ведущий инженер эксплуатации (L2),senior,офис,d3:2b
+91,102375620,Инженер функционального сопровождения (2 линия),middle,офис,d3:2b
+91,103994728,Инженер функционального сопровождения,middle,гибрид,d3:2b
+92,102406870,DevOps [Junior],junior,удалённо,d3:2b
+92,102406976,DevOps (Junior) specialist,junior,удалённо,d3:2b
+92,102407018,DevOps-специалист (Junior),junior,удалённо,d3:2b
+93,102910871,DevOps engineer/ Системный инженер,middle,удалённо,d3:2b
+93,102910889,DevOps engineer/Системный инженер,middle,удалённо,d3:2b
+94,103137967,DevOps инженер,middle,не указано,d3:2b
+94,104448912,DevOps junior,junior,не указано,d3:2b
+95,103159696,DevOps инженер (удаленно),middle,удалённо,d3:2b
+95,105220368,DevOps-инженер (удаленно),middle,удалённо,d3:2b
+96,103270649,Middle DevOps [Строки],middle,не указано,d3:2b
+96,106207393,DevOps,middle,не указано,d3:2b
+97,103274381,"Senior Fullstack Developer, Team Lead, DevOps, Руководитель группы разработки (Екатеринбург, офис)",senior,офис,d3:2b
+97,103286148,"Senior Backend Developer, Team Lead DevOps, Тимлид, Руководитель группы разработчиков (Екб, офис)",senior,офис,d3:2b
+97,103923171,"Senior Backend Developer/Team Lead DevOps/Руководитель группы разработчиков (Екатеринбург, офис)",senior,офис,d3:2b
+97,104711805,"Senior Fullstack Developer/Team Lead, DevOps/Руководитель группы разработки (Екатеринбург, офис)",senior,офис,d3:2b
+98,103464281,DevOps Инженер (удаленно),middle,удалённо,d3:2b
+98,104684827,DevOps Инженер,middle,удалённо,d3:2b
+99,103501213,DevOps-инженер (Трайб Data office),middle,гибрид,d3:2b
+99,106890082,DevOps-инженер/ ML (Трайб Data office),middle,гибрид,d3:2b
+100,103505671,DevOps инженер (Сфера CI/CD),middle,не указано,d3:2b
+100,104656679,DevOps инженер (Сфера),middle,не указано,d3:2b
+101,103584632,DevOps/ Системный администратор,middle,офис,d3:2b
+101,104960889,DevOps/Системный администратор,middle,офис,d3:2b
+102,104078871,Администратор баз данных,middle,офис,d3:2b
+102,106453109,Администратор баз данных (DBA Oracle/Postgres),middle,не указано,d3:2b
+103,104101069,Devops-инженер,middle,гибрид,d3:2b
+103,104714275,DevOps-инженер,middle,гибрид,d3:2b
+104,104146788,Специалист по администрированию информационных систем/Junior DevOps Engineer,middle,офис,d3:2b
+104,106244343,Специалист по администрированию информационных систем/DevOps Engineer,middle,офис,d3:2b
+105,104388699,DevOps/ middle /удалённо,middle,удалённо,d3:2b
+105,107005960,DevOps /удалённо,middle,удалённо,d3:2b
+106,104414723,Junior DevOps инженер,junior,гибрид,d3:2b
+106,106919153,Middle devOps инженер,middle,гибрид,d3:2b
+107,104441629,Devops (Agile дэшборд),middle,гибрид,d3:2b
+107,106108483,Devops инженер (Agile дэшборд),middle,гибрид,d3:2b
+108,104494065,Старший DevOps-инженер,senior,офис,d3:2b
+108,104879368,Старший DevOps инженер,senior,офис,d3:2b
+109,104782878,SDET Senior,senior,удалённо,d3:2b
+109,105203347,SDET,senior,удалённо,d3:2b
+110,104835929,DevOps инженер/Системный администратор,middle,удалённо,d3:2b
+110,105065059,DevOps инженер/SRE,middle,удалённо,d3:2b
+111,105043501,DevOps,middle,гибрид,d3:2b
+111,106469602,DevOps инженер,middle,гибрид,d3:2b
+112,105048522,Devops-инженер,middle,гибрид,d3:2b
+112,105049511,DevOps-инженер,middle,гибрид,d3:2b
+113,105073785,Партнер DevOps,senior,не указано,d3:2b
+113,105073837,Партнер в направлении DevOps,senior,не указано,d3:2b
+114,105079848,Senior DevOps Engineer в продуктовую экосистему,senior,гибрид,d3:2b
+114,106651944,Senior DevOps Engineer,senior,гибрид,d3:2b
+115,105120016,Middle DevOps Specialist,middle,удалённо,d3:2b
+115,105681351,Middle DevOps,middle,удалённо,d3:2b
+116,105226632,Senior ML Platform Engineer,senior,удалённо,d3:2b
+116,105258156,MLOps инженер/ML Platform Engineer,middle,удалённо,d3:2b
+117,105336914,Devops-инженер,middle,гибрид,d3:2b
+117,106467575,Devops -инженер,middle,гибрид,d3:2b
+118,105479221,Сетевой администратор/DevOps,middle,гибрид,d3:2b
+118,107212898,DevOps / Системный администратор,middle,гибрид,d3:2b
+119,105527531,DevOps Engineer / Девопс инженер,senior,удалённо,d3:2b
+119,106273375,DevOps Engineer / DevOps инженер,middle,удалённо,d3:2b
+120,105636979,DevOps-инженер,middle,удалённо,d3:2b
+120,106304106,DevOps-инженер (удаленно),middle,удалённо,d3:2b
+121,105742291,Senior DevOps engineer / Старший DevOps инженер (TATLIN.UNIFIED),senior,не указано,d3:2b
+121,105742350,Senior DevOps engineer/Старший DevOps инженер (TATLIN.UNIFIED),senior,не указано,d3:2b
+122,106458970,"Senior QA Engineer (Python)/ Инженер по авто-тестированию (DevOps, Platforms and Security Team)",senior,не указано,d3:2b
+122,107113574,"Senior QA Engineer (Python)/Инженер по автотестированию (DevOps, Platforms and Security Team)",senior,не указано,d3:2b
+123,106601669,Devops инженер (удаленка),middle,удалённо,d3:2b
+123,107113409,DevOps-инженер,middle,удалённо,d3:2b
+124,106781961,DevOps-инженер (middle+),middle,не указано,d3:2b
+124,106781964,"DevOps-инженер, middle+",middle,не указано,d3:2b

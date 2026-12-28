@@ -1,0 +1,22 @@
+services:
+  zk1:
+    image: zookeeper:3.9.6
+    container_name: zk1
+    hostname: zk1
+    command: ["zkServer.sh", "start-foreground"]
+    ports: ["2181:2181"]
+    volumes: ["./zk/zk1/conf:/conf", "./zk/zk1/data:/data"]
+  zk2:
+    image: zookeeper:3.9.6
+    container_name: zk2
+    hostname: zk2
+    command: ["zkServer.sh", "start-foreground"]
+    ports: ["2182:2182"]
+    volumes: ["./zk/zk2/conf:/conf", "./zk/zk2/data:/data"]
+  zk3:
+    image: zookeeper:3.9.6
+    container_name: zk3
+    hostname: zk3
+    command: ["zkServer.sh", "start-foreground"]
+    ports: ["2183:2183"]
+    volumes: ["./zk/zk3/conf:/conf", "./zk/zk3/data:/data"]
